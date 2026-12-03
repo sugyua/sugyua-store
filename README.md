@@ -1,0 +1,1 @@
+# sugyua-store
