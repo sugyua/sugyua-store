@@ -34,15 +34,15 @@
         "privacy": [
           {
             "name": "NSCameraUsageDescription",
-            "usageDescription": ""
+            "usageDescription": "Permissão declarada pelo aplicativo exportado com Godot; o protótipo não possui funcionalidade de câmera."
           },
           {
             "name": "NSMicrophoneUsageDescription",
-            "usageDescription": ""
+            "usageDescription": "Permissão declarada pelo aplicativo exportado com Godot; o protótipo não possui funcionalidade de gravação de áudio."
           },
           {
             "name": "NSPhotoLibraryUsageDescription",
-            "usageDescription": ""
+            "usageDescription": "Permissão declarada pelo aplicativo exportado com Godot; o protótipo não possui funcionalidade de acesso à biblioteca de fotos."
           }
         ]
       }
