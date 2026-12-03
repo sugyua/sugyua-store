@@ -31,20 +31,11 @@
       "size": 22936068,
       "appPermissions": {
         "entitlements": [],
-        "privacy": [
-          {
-            "name": "NSCameraUsageDescription",
-            "usageDescription": "Permissão declarada pelo aplicativo exportado com Godot; o protótipo não possui funcionalidade de câmera."
-          },
-          {
-            "name": "NSMicrophoneUsageDescription",
-            "usageDescription": "Permissão declarada pelo aplicativo exportado com Godot; o protótipo não possui funcionalidade de gravação de áudio."
-          },
-          {
-            "name": "NSPhotoLibraryUsageDescription",
-            "usageDescription": "Permissão declarada pelo aplicativo exportado com Godot; o protótipo não possui funcionalidade de acesso à biblioteca de fotos."
-          }
-        ]
+        "privacy": {
+          "NSCameraUsageDescription": "Permissão declarada pelo aplicativo exportado com Godot; o protótipo não possui funcionalidade de câmera.",
+          "NSMicrophoneUsageDescription": "Permissão declarada pelo aplicativo exportado com Godot; o protótipo não possui funcionalidade de gravação de áudio.",
+          "NSPhotoLibraryUsageDescription": "Permissão declarada pelo aplicativo exportado com Godot; o protótipo não possui funcionalidade de acesso à biblioteca de fotos."
+        }
       }
     },
     {
@@ -82,7 +73,7 @@
       "size": 56021,
       "appPermissions": {
         "entitlements": [],
-        "privacy": []
+        "privacy": {}
       }
     }
   ],
