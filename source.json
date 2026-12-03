@@ -11,40 +11,27 @@
       "developerName": "Sugyua",
       "subtitle": "Action RPG — protótipo",
       "localizedDescription": "Protótipo de fã não oficial, com arena, combate, progressão e gráficos provisórios. Teste de instalação e controle no iPhone.",
-      "iconURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/jujutsu-rpg-v0.0.1/icon.png",
+      "iconURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/jujutsu-rpg-v0.0.2/icon.png",
       "tintColor": "#9B7DE5",
       "versions": [
         {
-          "version": "0.0.1",
-          "buildVersion": "1",
-          "date": "2026-12-03T04:33:48Z",
-          "localizedDescription": "Primeiro protótipo técnico. Teste no iPhone pendente.",
-          "downloadURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/jujutsu-rpg-v0.0.1/JujutsuRPG-iOS-0.0.1-unsigned.ipa",
-          "size": 22936068,
+          "version": "0.0.2",
+          "buildVersion": "2",
+          "date": "2026-12-03T23:56:52Z",
+          "localizedDescription": "Correção de privacidade: removidas as três permissões vazias não utilizadas do IPA nativo.",
+          "downloadURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/jujutsu-rpg-v0.0.2/JujutsuRPG-iOS-0.0.2-unsigned.ipa",
+          "size": 22905855,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.0.1",
-      "versionDate": "2026-12-03T04:33:48Z",
-      "versionDescription": "Primeiro protótipo técnico. Teste no iPhone pendente.",
-      "downloadURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/jujutsu-rpg-v0.0.1/JujutsuRPG-iOS-0.0.1-unsigned.ipa",
-      "size": 22936068,
+      "version": "0.0.2",
+      "versionDate": "2026-12-03T23:56:52Z",
+      "versionDescription": "Correção de privacidade: removidas as três permissões vazias não utilizadas do IPA nativo.",
+      "downloadURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/jujutsu-rpg-v0.0.2/JujutsuRPG-iOS-0.0.2-unsigned.ipa",
+      "size": 22905855,
       "appPermissions": {
         "entitlements": [],
-        "privacy": [
-          {
-            "name": "Camera",
-            "usageDescription": "Permissão declarada pelo aplicativo exportado com Godot; o protótipo não possui funcionalidade de câmera."
-          },
-          {
-            "name": "Microphone",
-            "usageDescription": "Permissão declarada pelo aplicativo exportado com Godot; o protótipo não possui funcionalidade de gravação de áudio."
-          },
-          {
-            "name": "PhotoLibrary",
-            "usageDescription": "Permissão declarada pelo aplicativo exportado com Godot; o protótipo não possui funcionalidade de acesso à biblioteca de fotos."
-          }
-        ]
+        "privacy": []
       }
     },
     {
