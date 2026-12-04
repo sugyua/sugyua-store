@@ -53,6 +53,15 @@
       "tintColor": "#C9A35C",
       "versions": [
         {
+          "version": "0.0.6",
+          "buildVersion": "6",
+          "size": 253151,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://drive.google.com/uc?export=download&id=1tRRq6xTsdzAhWAVziBmeQAMT-RCh1vDm",
+          "localizedDescription": "Molduras por raridade, efeitos holográfico, metalizado e Foil, inclinação das cartas, animações na abertura de pacotes e recompensas. Ilustrações provisórias.",
+          "date": "2026-12-04"
+        },
+        {
           "version": "0.0.5",
           "buildVersion": "5",
           "size": 218310,
@@ -98,11 +107,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.0.5",
-      "versionDate": "2026-12-03",
-      "versionDescription": "50 cartas de Dark Souls III em português, álbum por raridade, página SS destacada, numeração, filtros, favoritos, venda protegida de duplicatas e estatísticas. Ilustrações provisórias.",
-      "downloadURL": "https://drive.google.com/uc?export=download&id=1qqpl3tzZGaa5Vli9IYe9PNDNOsWo2g-1",
-      "size": 218310,
+      "version": "0.0.6",
+      "versionDate": "2026-12-04",
+      "versionDescription": "Molduras por raridade, efeitos holográfico, metalizado e Foil, inclinação das cartas, animações na abertura de pacotes e recompensas. Ilustrações provisórias.",
+      "downloadURL": "https://drive.google.com/uc?export=download&id=1tRRq6xTsdzAhWAVziBmeQAMT-RCh1vDm",
+      "size": 253151,
       "appPermissions": {
         "entitlements": [],
         "privacy": []
