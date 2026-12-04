@@ -15,6 +15,15 @@
       "tintColor": "#C9A35C",
       "versions": [
         {
+          "version": "0.0.4",
+          "buildVersion": "4",
+          "date": "2026-12-03",
+          "localizedDescription": "Revelar todas em grade, guardar todas, venda individual, duplicatas e ampliação.",
+          "downloadURL": "https://drive.google.com/uc?export=download&id=1LzM4QfrhJX4_CCM-VBhKA9DEiZ6sg4eb",
+          "size": 162697,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.0.3",
           "buildVersion": "3",
           "date": "2026-12-03T23:59:24Z",
@@ -42,11 +51,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.0.3",
-      "versionDate": "2026-12-03T23:59:24Z",
-      "versionDescription": "Álbum paginado, miniaturas, contador de duplicatas, revelação animada, efeitos visuais e ilustrações vetoriais provisórias.",
-      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.0.3/CardCollector-0.0.3.ipa",
-      "size": 138899,
+      "version": "0.0.4",
+      "versionDate": "2026-12-03",
+      "versionDescription": "Revelar todas em grade, guardar todas, venda individual, duplicatas e ampliação.",
+      "downloadURL": "https://drive.google.com/uc?export=download&id=1LzM4QfrhJX4_CCM-VBhKA9DEiZ6sg4eb",
+      "size": 162697,
       "appPermissions": {
         "entitlements": [],
         "privacy": []
