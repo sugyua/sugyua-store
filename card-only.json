@@ -10,10 +10,19 @@
       "bundleIdentifier": "br.sugyua.cardcollector",
       "developerName": "Sugyua",
       "subtitle": "Protótipo jogável",
-      "localizedDescription": "Protótipo nativo offline. Coleção original provisória de 50 cartas, pacotes, álbum e venda de cartas.",
+      "localizedDescription": "Colecionador nativo offline com coleção de Dark Souls III, álbuns por raridade, pacotes e venda de cartas.",
       "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.0.3/icon.png",
       "tintColor": "#C9A35C",
       "versions": [
+        {
+          "version": "0.0.5",
+          "buildVersion": "5",
+          "size": 218310,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://drive.google.com/uc?export=download&id=1qqpl3tzZGaa5Vli9IYe9PNDNOsWo2g-1",
+          "localizedDescription": "50 cartas de Dark Souls III em português, álbum por raridade, página SS destacada, numeração, filtros, favoritos, venda protegida de duplicatas e estatísticas. Ilustrações provisórias.",
+          "date": "2026-12-03"
+        },
         {
           "version": "0.0.4",
           "buildVersion": "4",
@@ -51,11 +60,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.0.4",
+      "version": "0.0.5",
       "versionDate": "2026-12-03",
-      "versionDescription": "Revelar todas em grade, guardar todas, venda individual, duplicatas e ampliação.",
-      "downloadURL": "https://drive.google.com/uc?export=download&id=1LzM4QfrhJX4_CCM-VBhKA9DEiZ6sg4eb",
-      "size": 162697,
+      "versionDescription": "50 cartas de Dark Souls III em português, álbum por raridade, página SS destacada, numeração, filtros, favoritos, venda protegida de duplicatas e estatísticas. Ilustrações provisórias.",
+      "downloadURL": "https://drive.google.com/uc?export=download&id=1qqpl3tzZGaa5Vli9IYe9PNDNOsWo2g-1",
+      "size": 218310,
       "appPermissions": {
         "entitlements": [],
         "privacy": []
