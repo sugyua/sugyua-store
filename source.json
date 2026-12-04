@@ -86,10 +86,19 @@
       "bundleIdentifier": "com.destinia.tcidiagnostic",
       "developerName": "Sugyua",
       "subtitle": "RPG — build nativa",
-      "localizedDescription": "Versão nativa iOS, build 31, preservada do pacote original. Instalação pelo SideStore ou importação no LiveContainer. Download hospedado no Google Drive; teste de instalação pela fonte pendente.",
+      "localizedDescription": "Build 32 nativa: diagnósticos ocultos por padrão, configuração por toque de dois dedos, telemetria opcional de FPS, memória e estado térmico para o Google Drive.",
       "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/icon.png",
       "tintColor": "#A58C58",
       "versions": [
+        {
+          "version": "0.5.5",
+          "buildVersion": "32",
+          "date": "2026-12-03",
+          "localizedDescription": "Build 32 nativa: diagnósticos ocultos por padrão, configuração por toque de dois dedos, telemetria opcional de FPS, memória e estado térmico para o Google Drive.",
+          "downloadURL": "https://drive.google.com/uc?export=download&id=1xwTu_q0pC-KpsUMV8De_Qj3LqaaiYDhg",
+          "size": 4696721,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.5.5",
           "buildVersion": "31",
@@ -102,9 +111,9 @@
       ],
       "version": "0.5.5",
       "versionDate": "2026-12-03",
-      "versionDescription": "Versão nativa iOS, build 31, preservada do pacote original. Instalação pelo SideStore ou importação no LiveContainer. Download hospedado no Google Drive; teste de instalação pela fonte pendente.",
-      "downloadURL": "https://drive.google.com/uc?export=download&id=1neSCmioiNQiaLDwjPWs8HaiFtyw3XWtU",
-      "size": 4687894,
+      "versionDescription": "Build 32 nativa: diagnósticos ocultos por padrão, configuração por toque de dois dedos, telemetria opcional de FPS, memória e estado térmico para o Google Drive.",
+      "downloadURL": "https://drive.google.com/uc?export=download&id=1xwTu_q0pC-KpsUMV8De_Qj3LqaaiYDhg",
+      "size": 4696721,
       "appPermissions": {
         "entitlements": [],
         "privacy": []
