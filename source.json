@@ -15,6 +15,15 @@
       "tintColor": "#9B7DE5",
       "versions": [
         {
+          "version": "0.0.3",
+          "buildVersion": "3",
+          "size": 22940376,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/jujutsu-rpg-v0.0.3/JujutsuRPG-iOS-0.0.3-unsigned.ipa",
+          "localizedDescription": "Controles multitouch, joystick virtual, ataques, esquiva, habilidades, itens e suporte a controle físico.",
+          "date": "2026-12-03"
+        },
+        {
           "version": "0.0.2",
           "buildVersion": "2",
           "date": "2026-12-03T23:56:52Z",
@@ -24,11 +33,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.0.2",
-      "versionDate": "2026-12-03T23:56:52Z",
-      "versionDescription": "Correção de privacidade: removidas as três permissões vazias não utilizadas do IPA nativo.",
-      "downloadURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/jujutsu-rpg-v0.0.2/JujutsuRPG-iOS-0.0.2-unsigned.ipa",
-      "size": 22905855,
+      "version": "0.0.3",
+      "versionDate": "2026-12-03",
+      "versionDescription": "Controles multitouch, joystick virtual, ataques, esquiva, habilidades, itens e suporte a controle físico.",
+      "downloadURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/jujutsu-rpg-v0.0.3/JujutsuRPG-iOS-0.0.3-unsigned.ipa",
+      "size": 22940376,
       "appPermissions": {
         "entitlements": [],
         "privacy": []
@@ -39,10 +48,19 @@
       "bundleIdentifier": "br.sugyua.cardcollector",
       "developerName": "Sugyua",
       "subtitle": "Protótipo jogável",
-      "localizedDescription": "Protótipo nativo offline. Coleção original provisória de 50 cartas, pacotes, álbum e venda de cartas.",
+      "localizedDescription": "Colecionador nativo offline com coleção de Dark Souls III, álbuns por raridade, pacotes e venda de cartas.",
       "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.0.3/icon.png",
       "tintColor": "#C9A35C",
       "versions": [
+        {
+          "version": "0.0.5",
+          "buildVersion": "5",
+          "size": 218310,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://drive.google.com/uc?export=download&id=1qqpl3tzZGaa5Vli9IYe9PNDNOsWo2g-1",
+          "localizedDescription": "50 cartas de Dark Souls III em português, álbum por raridade, página SS destacada, numeração, filtros, favoritos, venda protegida de duplicatas e estatísticas. Ilustrações provisórias.",
+          "date": "2026-12-03"
+        },
         {
           "version": "0.0.4",
           "buildVersion": "4",
@@ -80,11 +98,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.0.4",
+      "version": "0.0.5",
       "versionDate": "2026-12-03",
-      "versionDescription": "Revelar todas em grade, guardar todas, venda individual, duplicatas e ampliação.",
-      "downloadURL": "https://drive.google.com/uc?export=download&id=1LzM4QfrhJX4_CCM-VBhKA9DEiZ6sg4eb",
-      "size": 162697,
+      "versionDescription": "50 cartas de Dark Souls III em português, álbum por raridade, página SS destacada, numeração, filtros, favoritos, venda protegida de duplicatas e estatísticas. Ilustrações provisórias.",
+      "downloadURL": "https://drive.google.com/uc?export=download&id=1qqpl3tzZGaa5Vli9IYe9PNDNOsWo2g-1",
+      "size": 218310,
       "appPermissions": {
         "entitlements": [],
         "privacy": []
@@ -95,10 +113,19 @@
       "bundleIdentifier": "com.destinia.tcidiagnostic",
       "developerName": "Sugyua",
       "subtitle": "RPG — build nativa",
-      "localizedDescription": "Build 32 nativa: diagnósticos ocultos por padrão, configuração por toque de dois dedos, telemetria opcional de FPS, memória e estado térmico para o Google Drive.",
+      "localizedDescription": "Build 33 nativa: leitor QR de telemetria, teste de conexão, configuração manual e contador de FPS na borda preta.",
       "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/icon.png",
       "tintColor": "#A58C58",
       "versions": [
+        {
+          "version": "0.5.6",
+          "buildVersion": "33",
+          "size": 4707742,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://drive.google.com/uc?export=download&id=1KV6RxlNx8Edv3NJ3PK3JIHp5wG-MR1zG",
+          "localizedDescription": "Build 33 nativa: leitor QR de telemetria, teste de conexão, configuração manual e contador de FPS na borda preta.",
+          "date": "2026-12-03"
+        },
         {
           "version": "0.5.5",
           "buildVersion": "32",
@@ -118,14 +145,19 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.5.5",
+      "version": "0.5.6",
       "versionDate": "2026-12-03",
-      "versionDescription": "Build 32 nativa: diagnósticos ocultos por padrão, configuração por toque de dois dedos, telemetria opcional de FPS, memória e estado térmico para o Google Drive.",
-      "downloadURL": "https://drive.google.com/uc?export=download&id=1xwTu_q0pC-KpsUMV8De_Qj3LqaaiYDhg",
-      "size": 4696721,
+      "versionDescription": "Build 33 nativa: leitor QR de telemetria, teste de conexão, configuração manual e contador de FPS na borda preta.",
+      "downloadURL": "https://drive.google.com/uc?export=download&id=1KV6RxlNx8Edv3NJ3PK3JIHp5wG-MR1zG",
+      "size": 4707742,
       "appPermissions": {
         "entitlements": [],
-        "privacy": []
+        "privacy": [
+          {
+            "name": "NSCameraUsageDescription",
+            "usageDescription": "Escanear o QR de configuracao da telemetria Destinia."
+          }
+        ]
       }
     }
   ],
