@@ -11,9 +11,18 @@
       "developerName": "Sugyua",
       "subtitle": "Protótipo jogável",
       "localizedDescription": "Protótipo nativo offline. Coleção original provisória de 50 cartas, pacotes, álbum e venda de cartas.",
-      "iconURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/card-collector-v0.0.2/icon.png",
+      "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.0.3/icon.png",
       "tintColor": "#C9A35C",
       "versions": [
+        {
+          "version": "0.0.3",
+          "buildVersion": "3",
+          "date": "2026-12-03T23:59:24Z",
+          "localizedDescription": "Álbum paginado, miniaturas, contador de duplicatas, revelação animada, efeitos visuais e ilustrações vetoriais provisórias.",
+          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.0.3/CardCollector-0.0.3.ipa",
+          "size": 138899,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.0.2",
           "buildVersion": "2",
@@ -33,11 +42,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.0.2",
-      "versionDate": "2026-12-03T23:41:44Z",
-      "versionDescription": "Protótipo jogável",
-      "downloadURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/card-collector-v0.0.2/CardCollector-0.0.2.ipa",
-      "size": 56021,
+      "version": "0.0.3",
+      "versionDate": "2026-12-03T23:59:24Z",
+      "versionDescription": "Álbum paginado, miniaturas, contador de duplicatas, revelação animada, efeitos visuais e ilustrações vetoriais provisórias.",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.0.3/CardCollector-0.0.3.ipa",
+      "size": 138899,
       "appPermissions": {
         "entitlements": [],
         "privacy": []
