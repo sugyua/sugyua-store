@@ -15,6 +15,15 @@
       "tintColor": "#C9A35C",
       "versions": [
         {
+          "version": "0.0.7",
+          "buildVersion": "7",
+          "size": 276965,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.0.7/CardCollector-0.0.7.ipa",
+          "localizedDescription": "Busca e ordenação no álbum, loja renovada, novas conquistas, efeitos SS e abertura de pacotes aprimorada. Arte procedural revisada.",
+          "date": "2026-12-05"
+        },
+        {
           "version": "0.0.6",
           "buildVersion": "6",
           "size": 253151,
@@ -69,11 +78,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.0.6",
-      "versionDate": "2026-12-04",
-      "versionDescription": "Molduras por raridade, efeitos holográfico, metalizado e Foil, inclinação das cartas, animações na abertura de pacotes e recompensas. Ilustrações provisórias.",
-      "downloadURL": "https://drive.google.com/uc?export=download&id=1tRRq6xTsdzAhWAVziBmeQAMT-RCh1vDm",
-      "size": 253151,
+      "version": "0.0.7",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Busca e ordenação no álbum, loja renovada, novas conquistas, efeitos SS e abertura de pacotes aprimorada. Arte procedural revisada.",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.0.7/CardCollector-0.0.7.ipa",
+      "size": 276965,
       "appPermissions": {
         "entitlements": [],
         "privacy": []
