@@ -140,10 +140,19 @@
       "bundleIdentifier": "com.destinia.tcidiagnostic",
       "developerName": "Sugyua",
       "subtitle": "RPG — build nativa",
-      "localizedDescription": "Build 33 nativa: leitor QR de telemetria, teste de conexão, configuração manual e contador de FPS na borda preta.",
+      "localizedDescription": "Build 34 nativa: conversão RGB565 otimizada, redução de renderizações repetidas e telemetria separada de FPS da lógica e atualizações visuais. Cadência original e saves preservados.",
       "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/icon.png",
       "tintColor": "#A58C58",
       "versions": [
+        {
+          "version": "0.5.7",
+          "buildVersion": "34",
+          "date": "2026-12-06",
+          "localizedDescription": "Build 34 nativa: conversão RGB565 otimizada, redução de renderizações repetidas e telemetria separada de FPS da lógica e atualizações visuais. Cadência original e saves preservados.",
+          "downloadURL": "https://drive.google.com/uc?export=download&id=1CA36CUQ7fNZehGFOGczNBHLzFlSPn4h_",
+          "size": 4708870,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.5.6",
           "buildVersion": "33",
@@ -172,11 +181,11 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.5.6",
-      "versionDate": "2026-12-03",
-      "versionDescription": "Build 33 nativa: leitor QR de telemetria, teste de conexão, configuração manual e contador de FPS na borda preta.",
-      "downloadURL": "https://drive.google.com/uc?export=download&id=1KV6RxlNx8Edv3NJ3PK3JIHp5wG-MR1zG",
-      "size": 4707742,
+      "version": "0.5.7",
+      "versionDate": "2026-12-06",
+      "versionDescription": "Build 34 nativa: conversão RGB565 otimizada, redução de renderizações repetidas e telemetria separada de FPS da lógica e atualizações visuais. Cadência original e saves preservados.",
+      "downloadURL": "https://drive.google.com/uc?export=download&id=1CA36CUQ7fNZehGFOGczNBHLzFlSPn4h_",
+      "size": 4708870,
       "appPermissions": {
         "entitlements": [],
         "privacy": [
