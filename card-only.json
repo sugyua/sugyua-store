@@ -15,6 +15,15 @@
       "tintColor": "#C9A35C",
       "versions": [
         {
+          "version": "0.0.8",
+          "buildVersion": "8",
+          "size": 2977238,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.0.8/CardCollector-0.0.8.ipa",
+          "localizedDescription": "Versão de teste com 18 ilustrações individuais e 32 artes provisórias.",
+          "date": "2026-12-05"
+        },
+        {
           "version": "0.0.7",
           "buildVersion": "7",
           "size": 276965,
@@ -78,11 +87,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.0.7",
+      "version": "0.0.8",
       "versionDate": "2026-12-05",
-      "versionDescription": "Busca e ordenação no álbum, loja renovada, novas conquistas, efeitos SS e abertura de pacotes aprimorada. Arte procedural revisada.",
-      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.0.7/CardCollector-0.0.7.ipa",
-      "size": 276965,
+      "versionDescription": "Versão de teste com 18 ilustrações individuais e 32 artes provisórias.",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.0.8/CardCollector-0.0.8.ipa",
+      "size": 2977238,
       "appPermissions": {
         "entitlements": [],
         "privacy": []
