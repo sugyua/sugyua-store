@@ -204,6 +204,32 @@
           }
         ]
       }
+    },
+    {
+      "name": "CompanionStudio",
+      "bundleIdentifier": "br.sugyua.companionstudio",
+      "developerName": "Sugyua",
+      "subtitle": "Chat com IA do PC — protótipo",
+      "localizedDescription": "Abre no iPhone o CompanionStudio que corre no PC (KoboldCpp local). O PC tem de estar ligado, com o KoboldCpp aberto.",
+      "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/companionstudio/icon.png",
+      "tintColor": "#9B7DE5",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "size": 46613,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/companionstudio/0.1.0/CompanionStudio-iOS-unsigned.ipa",
+          "localizedDescription": "Primeira versão: abre o CompanionStudio do PC no iPhone.",
+          "date": "2026-12-07"
+        }
+      ],
+      "version": "0.1.0",
+      "versionDate": "2026-12-07",
+      "versionDescription": "Primeira versão: abre o CompanionStudio do PC no iPhone.",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/companionstudio/0.1.0/CompanionStudio-iOS-unsigned.ipa",
+      "size": 46613,
+      "appPermissions": { "entitlements": [], "privacy": [] }
     }
   ],
   "news": []
