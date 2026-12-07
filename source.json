@@ -93,7 +93,7 @@
           "buildVersion": "4",
           "date": "2026-12-03",
           "localizedDescription": "Revelar todas em grade, guardar todas, venda individual, duplicatas e ampliação.",
-          "downloadURL": "https://drive.google.com/uc?export=download&id=1LzM4QfrhJX4_CCM-VBhKA9DEiZ6sg4eb",
+          "downloadURL": "https://drive.google.com/uc?export=download&id=1LzM4QfrhJX4_CCM-VBhKA9DEIZ6sg4eb",
           "size": 162697,
           "minOSVersion": "16.0"
         },
@@ -140,10 +140,19 @@
       "bundleIdentifier": "com.destinia.tcidiagnostic",
       "developerName": "Sugyua",
       "subtitle": "RPG — build nativa",
-      "localizedDescription": "Build 34 nativa: conversão RGB565 otimizada, redução de renderizações repetidas e telemetria separada de FPS da lógica e atualizações visuais. Cadência original e saves preservados.",
+      "localizedDescription": "Build 35 nativa (Fase 0): flash do golpe crítico otimizado, buffer RGBA reutilizado, status da telemetria visível na tela e botão NUVEM.",
       "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/icon.png",
       "tintColor": "#A58C58",
       "versions": [
+        {
+          "version": "0.5.7.35",
+          "buildVersion": "35",
+          "date": "2026-12-07",
+          "localizedDescription": "Build 35 nativa (Fase 0): flash do golpe crítico otimizado, buffer RGBA reutilizado, status da telemetria visível na tela e botão NUVEM.",
+          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.35/TCIProbe-iOS-unsigned.ipa",
+          "size": 4711949,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.5.7",
           "buildVersion": "34",
@@ -181,11 +190,11 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.5.7",
-      "versionDate": "2026-12-06",
-      "versionDescription": "Build 34 nativa: conversão RGB565 otimizada, redução de renderizações repetidas e telemetria separada de FPS da lógica e atualizações visuais. Cadência original e saves preservados.",
-      "downloadURL": "https://drive.google.com/uc?export=download&id=1CA36CUQ7fNZehGFOGczNBHLzFlSPn4h_",
-      "size": 4708870,
+      "version": "0.5.7.35",
+      "versionDate": "2026-12-07",
+      "versionDescription": "Build 35 nativa (Fase 0): flash do golpe crítico otimizado, buffer RGBA reutilizado, status da telemetria visível na tela e botão NUVEM.",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.35/TCIProbe-iOS-unsigned.ipa",
+      "size": 4711949,
       "appPermissions": {
         "entitlements": [],
         "privacy": [
