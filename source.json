@@ -53,6 +53,15 @@
       "tintColor": "#C9A35C",
       "versions": [
         {
+          "version": "0.0.9",
+          "buildVersion": "9",
+          "size": 10787647,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/sugyua/card-collector/releases/download/card-collector-v0.0.9/CardCollector-0.0.9.ipa",
+          "localizedDescription": "As 50 cartas com ilustração individual fiel a Dark Souls III, sem arte provisória.",
+          "date": "2026-12-07"
+        },
+        {
           "version": "0.0.8",
           "buildVersion": "8",
           "size": 2977238,
@@ -125,11 +134,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.0.8",
-      "versionDate": "2026-12-05",
-      "versionDescription": "Versão de teste com 18 ilustrações individuais e 32 artes provisórias.",
-      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.0.8/CardCollector-0.0.8.ipa",
-      "size": 2977238,
+      "version": "0.0.9",
+      "versionDate": "2026-12-07",
+      "versionDescription": "As 50 cartas com ilustração individual fiel a Dark Souls III, sem arte provisória.",
+      "downloadURL": "https://github.com/sugyua/card-collector/releases/download/card-collector-v0.0.9/CardCollector-0.0.9.ipa",
+      "size": 10787647,
       "appPermissions": {
         "entitlements": [],
         "privacy": []
