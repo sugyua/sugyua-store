@@ -15,6 +15,16 @@
       "tintColor": "#9B7DE5",
       "versions": [
         {
+          "version": "0.0.5",
+          "buildVersion": "5",
+          "size": 23004430,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/jujutsu-rpg-v0.0.5/JujutsuRPG-iOS-0.0.5-unsigned.ipa",
+          "localizedDescription": "Gráficos melhorados.",
+          "date": "2026-12-07",
+          "sha256": "9c93f38c937eebacbe60985c25c920ca3bd23b4710bee64d056a4c9f00a14a03"
+        },
+        {
           "version": "0.0.4",
           "buildVersion": "4",
           "size": 23001092,
@@ -23,22 +33,13 @@
           "localizedDescription": "Mapas, chefes, missões, feitiços, som e cross-save.",
           "date": "2026-12-07",
           "sha256": "cc6f123aa7293065c748181270f9146052d99a1b5e0eb77ad4fb5e66573d6311"
-        },
-        {
-          "version": "0.0.3",
-          "buildVersion": "3",
-          "size": 22940376,
-          "minOSVersion": "16.0",
-          "downloadURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/jujutsu-rpg-v0.0.3/JujutsuRPG-iOS-0.0.3-unsigned.ipa",
-          "localizedDescription": "Controles multitouch, joystick virtual, ataques, esquiva, habilidades, itens e suporte a controle físico.",
-          "date": "2026-12-03"
         }
       ],
-      "version": "0.0.4",
+      "version": "0.0.5",
       "versionDate": "2026-12-07",
-      "versionDescription": "Mapas, chefes, missões, feitiços, som e cross-save.",
-      "downloadURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/jujutsu-rpg-v0.0.4/JujutsuRPG-iOS-0.0.4-unsigned.ipa",
-      "size": 23001092,
+      "versionDescription": "Gráficos melhorados.",
+      "downloadURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/jujutsu-rpg-v0.0.5/JujutsuRPG-iOS-0.0.5-unsigned.ipa",
+      "size": 23004430,
       "appPermissions": {
         "entitlements": [],
         "privacy": []
@@ -232,7 +233,7 @@
               },
         {
           "version": "0.5.7.35",
-          "buildVersion": "35",
+          "buildVersion": 35,
           "date": "2026-12-07",
           "localizedDescription": "Build 35 nativa (Fase 0): flash do golpe crítico otimizado, buffer RGBA reutilizado, status da telemetria visível na tela e botão NUVEM.",
           "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.35/TCIProbe-iOS-unsigned.ipa",
@@ -241,7 +242,7 @@
         },
         {
           "version": "0.5.7",
-          "buildVersion": "34",
+          "buildVersion": 34,
           "date": "2026-12-06",
           "localizedDescription": "Build 34 nativa: conversão RGB565 otimizada, redução de renderizações repetidas e telemetria separada de FPS da lógica e atualizações visuais. Cadência original e saves preservados.",
           "downloadURL": "https://drive.google.com/uc?export=download&id=1CA36CUQ7fNZehGFOGczNBHLzFlSPn4h_",
@@ -250,7 +251,7 @@
         },
         {
           "version": "0.5.6",
-          "buildVersion": "33",
+          "buildVersion": 33,
           "size": 4707742,
           "minOSVersion": "15.0",
           "downloadURL": "https://drive.google.com/uc?export=download&id=1KV6RxlNx8Edv3NJ3PK3JIHp5wG-MR1zG",
@@ -259,7 +260,7 @@
         },
         {
           "version": "0.5.5",
-          "buildVersion": "32",
+          "buildVersion": 32,
           "date": "2026-12-03",
           "localizedDescription": "Build 32 nativa: diagnósticos ocultos por padrão, configuração por toque de dois dedos, telemetria opcional de FPS, memória e estado térmico para o Google Drive.",
           "downloadURL": "https://drive.google.com/uc?export=download&id=1xwTu_q0pC-KpsUMV8De_Qj3LqaaiYDhg",
@@ -268,7 +269,7 @@
         },
         {
           "version": "0.5.5",
-          "buildVersion": "31",
+          "buildVersion": 31,
           "date": "2026-12-03",
           "localizedDescription": "Versão nativa iOS, build 31, preservada do pacote original. Instalação pelo SideStore ou importação no LiveContainer. Download hospedado no Google Drive; teste de instalação pela fonte pendente.",
           "downloadURL": "https://drive.google.com/uc?export=download&id=1neSCmioiNQiaLDwjPWs8HaiFtyw3XWtU",
