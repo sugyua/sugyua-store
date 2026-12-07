@@ -53,6 +53,15 @@
       "tintColor": "#C9A35C",
       "versions": [
         {
+          "version": "0.1.0",
+          "buildVersion": "10",
+          "size": 10952406,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.0/CardCollector-0.1.0.ipa",
+          "localizedDescription": "250 cartas em 5 coleções, fusão, missões diárias, carta do dia, sons e evento de Natal.",
+          "date": "2026-12-07"
+        },
+        {
           "version": "0.0.9",
           "buildVersion": "9",
           "size": 10787647,
@@ -134,11 +143,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.0.9",
+      "version": "0.1.0",
       "versionDate": "2026-12-07",
-      "versionDescription": "As 50 cartas com ilustração individual fiel a Dark Souls III, sem arte provisória.",
-      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.0.9/CardCollector-0.0.9.ipa",
-      "size": 10787647,
+      "versionDescription": "250 cartas em 5 coleções, fusão, missões diárias, carta do dia, sons e evento de Natal.",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.0/CardCollector-0.1.0.ipa",
+      "size": 10952406,
       "appPermissions": {
         "entitlements": [],
         "privacy": []
