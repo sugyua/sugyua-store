@@ -185,11 +185,12 @@
       "bundleIdentifier": "com.destinia.tcidiagnostic",
       "developerName": "Sugyua",
       "subtitle": "RPG — build nativa",
-      "localizedDescription": "Build 38 nativa (Fase 6 integrada, hook desligado): combate nativo junto ao jogo, sem mudar o jogo.",
+      "localizedDescription": "Build 39 nativa (correcao do crash do som ao abrir): o jogo travava no primeiro som e nem abria; agora abre normal. Combate nativo continua desligado.",
       "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/icon.png",
       "tintColor": "#A58C58",
       "versions": [
-              {
+        {"version": "0.5.7.39", "buildVersion": 39, "date": "2026-12-07", "localizedDescription": "Build 39 nativa (correcao do crash do som ao abrir): o jogo travava no primeiro som e nem abria; agora abre normal. Combate nativo continua desligado.", "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.39/TCIProbe-iOS-unsigned.ipa", "size": 8136057, "minOSVersion": "15.0"},      
+        {
                 "version": "0.5.7.38",
                 "buildVersion": 38,
                 "date": "2026-12-07",
@@ -253,11 +254,11 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.5.7.38",
+      "version": "0.5.7.39",
       "versionDate": "2026-12-07",
-      "versionDescription": "Build 38 nativa (Fase 6 integrada, hook desligado): combate nativo junto ao jogo, sem mudar o jogo.",
-      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.38/TCIProbe-iOS-unsigned.ipa",
-      "size": 8135782,
+      "versionDescription": "Build 39 nativa (correcao do crash do som ao abrir): o jogo travava no primeiro som e nem abria; agora abre normal. Combate nativo continua desligado.",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.39/TCIProbe-iOS-unsigned.ipa",
+      "size": 8136057,
       "appPermissions": {
         "entitlements": [],
         "privacy": [
