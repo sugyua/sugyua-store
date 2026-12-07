@@ -194,10 +194,11 @@
       "bundleIdentifier": "com.destinia.tcidiagnostic",
       "developerName": "Sugyua",
       "subtitle": "RPG — build nativa",
-      "localizedDescription": "Build 40 nativa (combate nativo ligado): o golpe, o critico e o dano agora rodam nativos, sem o tradutor. Compare o dano e o critico com o original.",
+      "localizedDescription": "Build 41 nativa (correcao do crash do primeiro hit): o primeiro golpe travava o jogo; agora o erro vira sem dano e o combate continua. Combate nativo ligado.",
       "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/icon.png",
       "tintColor": "#A58C58",
       "versions": [
+        {"version": "0.5.7.41", "buildVersion": 41, "date": "2026-12-07", "localizedDescription": "Build 41 nativa (correcao do crash do primeiro hit): o primeiro golpe travava o jogo; agora o erro vira sem dano e o combate continua. Combate nativo ligado.", "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.41/TCIProbe-iOS-unsigned.ipa", "size": 8136919, "minOSVersion": "15.0"},
         {"version": "0.5.7.40", "buildVersion": 40, "date": "2026-12-07", "localizedDescription": "Build 40 nativa (combate nativo ligado): o golpe, o critico e o dano agora rodam nativos, sem o tradutor. Compare o dano e o critico com o original.", "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.40/TCIProbe-iOS-unsigned.ipa", "size": 8136049, "minOSVersion": "15.0"},
         {"version": "0.5.7.39", "buildVersion": 39, "date": "2026-12-07", "localizedDescription": "Build 39 nativa (correcao do crash do som ao abrir): o jogo travava no primeiro som e nem abria; agora abre normal. Combate nativo continua desligado.", "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.39/TCIProbe-iOS-unsigned.ipa", "size": 8136057, "minOSVersion": "15.0"},      
         {
@@ -264,11 +265,11 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.5.7.40",
+      "version": "0.5.7.41",
       "versionDate": "2026-12-07",
-      "versionDescription": "Build 40 nativa (combate nativo ligado): o golpe, o critico e o dano agora rodam nativos, sem o tradutor. Compare o dano e o critico com o original.",
-      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.40/TCIProbe-iOS-unsigned.ipa",
-      "size": 8136049,
+      "versionDescription": "Build 41 nativa (correcao do crash do primeiro hit): o primeiro golpe travava o jogo; agora o erro vira sem dano e o combate continua. Combate nativo ligado.",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.41/TCIProbe-iOS-unsigned.ipa",
+      "size": 8136919,
       "appPermissions": {
         "entitlements": [],
         "privacy": [
