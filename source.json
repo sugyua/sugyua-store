@@ -52,6 +52,15 @@
       "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.0.3/icon.png",
       "tintColor": "#C9A35C",
       "versions": [
+      {
+        "version": "0.1.4",
+        "buildVersion": "14",
+        "size": 71602335,
+        "minOSVersion": "16.0",
+        "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.4/CardCollector-0.1.4.ipa",
+        "localizedDescription": "Brilho animado nas cartas S e SS, criar carta com pó e calendário do mês.",
+        "date": "2026-12-07"
+      },
         {
           "version": "0.1.3",
           "buildVersion": "13",
@@ -170,11 +179,11 @@
           "minOSVersion": "16.0"
         }
       ],
-    "version": "0.1.3",
+    "version": "0.1.4",
     "versionDate": "2026-12-07",
-    "versionDescription": "10 novidades: conquistas, roleta diária, desafio da semana, evento todo mês, pacote lendário, histórico, favoritas e música de fundo.",
-    "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.3/CardCollector-0.1.3.ipa",
-    "size": 71546763,
+    "versionDescription": "Brilho animado nas cartas S e SS, criar carta com pó e calendário do mês.",
+    "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.4/CardCollector-0.1.4.ipa",
+    "size": 71602335,
       "appPermissions": {
         "entitlements": [],
         "privacy": []
