@@ -158,7 +158,7 @@
       "bundleIdentifier": "com.destinia.tcidiagnostic",
       "developerName": "Sugyua",
       "subtitle": "RPG — build nativa",
-      "localizedDescription": "Build 37 nativa (Fase 0): flash do golpe crítico otimizado, buffer RGBA reutilizado, status da telemetria visível na tela e botão NUVEM.",
+      "localizedDescription": "Build 37 nativa (Fases 2, 3, 5 e 7): som nativo, save com backup, telas nativas e Multi Mode desligado.",
       "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/icon.png",
       "tintColor": "#A58C58",
       "versions": [
@@ -166,7 +166,7 @@
                 "version": "0.5.7.37",
                 "buildVersion": 37,
                 "date": "2026-12-07",
-                "localizedDescription": "Build 37 nativa (Fase 0): flash do golpe crítico otimizado, buffer RGBA reutilizado, status da telemetria visível na tela e botão NUVEM.",
+                "localizedDescription": "Build 37 nativa (Fases 2, 3, 5 e 7): som nativo, save com backup, telas nativas e Multi Mode desligado.",
                 "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.37/TCIProbe-iOS-unsigned.ipa",
                 "size": 8127827,
                 "minOSVersion": "15.0"
@@ -219,7 +219,7 @@
       ],
       "version": "0.5.7.37",
       "versionDate": "2026-12-07",
-      "versionDescription": "Build 37 nativa (Fase 0): flash do golpe crítico otimizado, buffer RGBA reutilizado, status da telemetria visível na tela e botão NUVEM.",
+      "versionDescription": "Build 37 nativa (Fases 2, 3, 5 e 7): som nativo, save com backup, telas nativas e Multi Mode desligado.",
       "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.37/TCIProbe-iOS-unsigned.ipa",
       "size": 8127827,
       "appPermissions": {
