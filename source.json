@@ -223,7 +223,7 @@
       "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/companionstudio/icon.png",
       "tintColor": "#9B7DE5",
       "versions": [
-        {
+{"version": "0.2.0", "buildVersion": "2", "size": 150400, "minOSVersion": "16.0", "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/companionstudio/0.2.0/CompanionStudio-iOS-unsigned.ipa", "localizedDescription": "Resposta da IA a aparecer aos poucos, motivo certo quando não liga, Wi-Fi de casa, memória do modelo dobrada, progresso real das fotos e conversas guardadas no iPhone.", "date": "2026-12-07"},        {
           "version": "0.1.0",
           "buildVersion": "1",
           "size": 46613,
@@ -233,11 +233,11 @@
           "date": "2026-12-07"
         }
       ],
-      "version": "0.1.0",
+      "version": "0.2.0",
       "versionDate": "2026-12-07",
-      "versionDescription": "Primeira versão: abre o CompanionStudio do PC no iPhone.",
-      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/companionstudio/0.1.0/CompanionStudio-iOS-unsigned.ipa",
-      "size": 46613,
+      "versionDescription": "Resposta da IA a aparecer aos poucos, motivo certo quando não liga, Wi-Fi de casa, memória do modelo dobrada, progresso real das fotos e conversas guardadas no iPhone.",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/companionstudio/0.2.0/CompanionStudio-iOS-unsigned.ipa",
+      "size": 150400,
       "appPermissions": { "entitlements": [], "privacy": [] }
     }
   ],
