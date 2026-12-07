@@ -54,6 +54,15 @@
       "tintColor": "#C9A35C",
       "versions": [
       {
+        "version": "0.1.5",
+        "buildVersion": "15",
+        "size": 71602472,
+        "minOSVersion": "16.0",
+        "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.5/CardCollector-0.1.5.ipa",
+        "localizedDescription": "Rodapé da carta agora mostra o nome da coleção certa.",
+        "date": "2026-12-07"
+      },
+      {
         "version": "0.1.4",
         "buildVersion": "14",
         "size": 71602335,
@@ -180,11 +189,11 @@
           "minOSVersion": "16.0"
         }
       ],
-    "version": "0.1.4",
+    "version": "0.1.5",
     "versionDate": "2026-12-07",
-    "versionDescription": "Brilho animado nas cartas S e SS, criar carta com pó e calendário do mês.",
-    "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.4/CardCollector-0.1.4.ipa",
-    "size": 71602335,
+    "versionDescription": "Rodapé da carta agora mostra o nome da coleção certa.",
+    "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.5/CardCollector-0.1.5.ipa",
+    "size": 71602472,
       "appPermissions": {
         "entitlements": [],
         "privacy": []
