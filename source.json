@@ -55,6 +55,15 @@
       "tintColor": "#C9A35C",
       "versions": [
       {
+        "version": "0.1.6",
+        "buildVersion": "16",
+        "size": 71609258,
+        "minOSVersion": "16.0",
+        "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.6/CardCollector-0.1.6.ipa",
+        "localizedDescription": "9 correções: importação de save, economia, metas, fusão, lendário, recompensa diária, apagar progresso, eventos de 2028 e tema claro.",
+        "date": "2026-12-07"
+      },
+      {
         "version": "0.1.5",
         "buildVersion": "15",
         "size": 71602472,
@@ -190,11 +199,11 @@
           "minOSVersion": "16.0"
         }
       ],
-    "version": "0.1.5",
+    "version": "0.1.6",
     "versionDate": "2026-12-07",
-    "versionDescription": "Rodapé da carta agora mostra o nome da coleção certa.",
-    "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.5/CardCollector-0.1.5.ipa",
-    "size": 71602472,
+    "versionDescription": "9 correções: importação de save, economia, metas, fusão, lendário, recompensa diária, apagar progresso, eventos de 2028 e tema claro.",
+    "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.6/CardCollector-0.1.6.ipa",
+    "size": 71609258,
       "appPermissions": {
         "entitlements": [],
         "privacy": []
