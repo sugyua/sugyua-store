@@ -214,10 +214,11 @@
       "bundleIdentifier": "com.destinia.tcidiagnostic",
       "developerName": "Sugyua",
       "subtitle": "RPG — build nativa",
-      "localizedDescription": "Build 44 nativa (resto do combate): o que acontece logo depois do golpe — efeito, drop e XP — agora é código nativo. Combate da Fase 6 continua desligado.",
+      "localizedDescription": "Build 45 experimental: correção da direção horizontal na animação de monstros. Paridade ARM/nativa validada em 440 casos. Teste no iPhone pendente.",
       "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/icon.png",
       "tintColor": "#A58C58",
       "versions": [
+        {"version": "0.5.7.45", "buildVersion": 45, "date": "2026-12-08", "localizedDescription": "Build 45 experimental: correção da direção horizontal na animação de monstros. Paridade ARM/nativa validada em 440 casos. Teste no iPhone pendente.", "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.45/TCIProbe-iOS-unsigned.ipa", "size": 8090947, "minOSVersion": "15.0"},
         {"version": "0.5.7.44", "buildVersion": 44, "date": "2026-12-08", "localizedDescription": "Build 44 nativa (resto do combate): o que acontece logo depois do golpe — efeito, drop e XP — agora é código nativo. Combate da Fase 6 continua desligado.", "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.44/TCIProbe-iOS-unsigned.ipa", "size": 8076373, "minOSVersion": "15.0"},
         {"version": "0.5.7.43", "buildVersion": 43, "date": "2026-12-07", "localizedDescription": "Build 43 nativa (som arrumado + log de crash): os efeitos agora tocam (eram .ogg, que o iPhone não lê, e viraram .m4a) e, se o jogo fechar sozinho, ele mostra o motivo na próxima abertura. Combate nativo continua desligado.", "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.43/TCIProbe-iOS-unsigned.ipa", "size": 8058793, "minOSVersion": "15.0"},
                 {"version": "0.5.7.42", "buildVersion": 42, "date": "2026-12-07", "localizedDescription": "Build 42 nativa (combate desligado): o combate novo travava no primeiro golpe, então voltou desligado como na 39. O jogo abre e joga normal.", "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.42/TCIProbe-iOS-unsigned.ipa", "size": 8136926, "minOSVersion": "15.0"},
@@ -288,11 +289,11 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.5.7.44",
+      "version": "0.5.7.45",
       "versionDate": "2026-12-08",
-      "versionDescription": "Build 44 nativa (resto do combate): o que acontece logo depois do golpe — efeito, drop e XP — agora é código nativo. Combate da Fase 6 continua desligado.",
-      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.44/TCIProbe-iOS-unsigned.ipa",
-      "size": 8076373,
+      "versionDescription": "Build 45 experimental: correção da direção horizontal na animação de monstros. Paridade ARM/nativa validada em 440 casos. Teste no iPhone pendente.",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.45/TCIProbe-iOS-unsigned.ipa",
+      "size": 8090947,
       "appPermissions": {
         "entitlements": [],
         "privacy": [
