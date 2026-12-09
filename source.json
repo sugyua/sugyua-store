@@ -214,10 +214,11 @@
       "bundleIdentifier": "com.destinia.tcidiagnostic",
       "developerName": "Sugyua",
       "subtitle": "RPG — build nativa",
-      "localizedDescription": "Build 46 experimental: corrige a identificacao da build na telemetria e adiciona pontos de diagnostico para efeitos e carregamento de mapas. Teste no iPhone pendente.",
+      "localizedDescription": "Build 47 experimental: relatório de quadros lentos com tempos do jogo e da preparação da imagem, atrasos e pontos de diagnóstico dos engasgos. Envio detalhado depende do servidor de telemetria atualizado. Teste no iPhone pendente.",
       "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/icon.png",
       "tintColor": "#A58C58",
       "versions": [
+        {"version":"0.5.7.47","buildVersion":"47","date":"2026-12-09","localizedDescription":"Build 47 experimental: relatório de quadros lentos com tempos do jogo e da preparação da imagem, atrasos e pontos de diagnóstico dos engasgos. Envio detalhado depende do servidor de telemetria atualizado. Teste no iPhone pendente.","downloadURL":"https://drive.google.com/uc?export=download&id=1qCiMXm7YNnyHfZlrAp1K9AobiTBqZAlp","size":8094239,"minOSVersion":"15.0","sha256":"623d875badd12993fd53cfffb1914e8887fd1fea4235e793a3d7bdf27c6de567"},
         {"version": "0.5.7.46", "buildVersion": "46", "date": "2026-12-09", "localizedDescription": "Build 46 experimental: corrige a identificacao da build na telemetria e adiciona pontos de diagnostico para efeitos e carregamento de mapas. Teste no iPhone pendente.", "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.46/TCIProbe-iOS-unsigned.ipa", "size": 8092692, "minOSVersion": "15.0"},
         {"version": "0.5.7.45", "buildVersion": "45", "date": "2026-12-08", "localizedDescription": "Build 45 experimental: correção da direção horizontal na animação de monstros. Paridade ARM/nativa validada em 440 casos. Teste no iPhone pendente.", "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.45/TCIProbe-iOS-unsigned.ipa", "size": 8090947, "minOSVersion": "15.0"},
         {"version": "0.5.7.44", "buildVersion": "44", "date": "2026-12-08", "localizedDescription": "Build 44 nativa (resto do combate): o que acontece logo depois do golpe — efeito, drop e XP — agora é código nativo. Combate da Fase 6 continua desligado.", "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.44/TCIProbe-iOS-unsigned.ipa", "size": 8076373, "minOSVersion": "15.0"},
@@ -290,11 +291,11 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.5.7.46",
+      "version": "0.5.7.47",
       "versionDate": "2026-12-09",
-      "versionDescription": "Build 46 experimental: corrige a identificacao da build na telemetria e adiciona pontos de diagnostico para efeitos e carregamento de mapas. Teste no iPhone pendente.",
-      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.46/TCIProbe-iOS-unsigned.ipa",
-      "size": 8092692,
+      "versionDescription": "Build 47 experimental: relatório de quadros lentos com tempos do jogo e da preparação da imagem, atrasos e pontos de diagnóstico dos engasgos. Envio detalhado depende do servidor de telemetria atualizado. Teste no iPhone pendente.",
+      "downloadURL": "https://drive.google.com/uc?export=download&id=1qCiMXm7YNnyHfZlrAp1K9AobiTBqZAlp",
+      "size": 8094239,
       "appPermissions": {
         "entitlements": [],
         "privacy": [
