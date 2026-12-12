@@ -1,431 +1,441 @@
 {
-  "name": "Sugyua Store",
-  "subtitle": "Jogos e aplicativos para iOS",
-  "description": "Catálogo pessoal de jogos e aplicativos para iOS. Protótipos disponíveis para teste de instalação.",
-  "website": "https://github.com/sugyua/sugyua-store",
-  "tintColor": "#9B7DE5",
-  "apps": [
+ "name": "Sugyua Store",
+ "subtitle": "Jogos e aplicativos para iOS",
+ "description": "Catálogo pessoal de jogos e aplicativos para iOS. Protótipos disponíveis para teste de instalação.",
+ "website": "https://github.com/sugyua/sugyua-store",
+ "tintColor": "#9B7DE5",
+ "apps": [
+  {
+   "name": "Jujutsu RPG",
+   "bundleIdentifier": "br.sugyua.jujutsurpg",
+   "developerName": "Sugyua",
+   "subtitle": "Action RPG — protótipo",
+   "localizedDescription": "Protótipo de fã não oficial, com arena, combate, progressão e gráficos provisórios. Teste de instalação e controle no iPhone.",
+   "iconURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/jujutsu-rpg-v0.0.2/icon.png",
+   "tintColor": "#9B7DE5",
+   "versions": [
     {
-      "name": "Jujutsu RPG",
-      "bundleIdentifier": "br.sugyua.jujutsurpg",
-      "developerName": "Sugyua",
-      "subtitle": "Action RPG — protótipo",
-      "localizedDescription": "Protótipo de fã não oficial, com arena, combate, progressão e gráficos provisórios. Teste de instalação e controle no iPhone.",
-      "iconURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/jujutsu-rpg-v0.0.2/icon.png",
-      "tintColor": "#9B7DE5",
-      "versions": [
-        {
-          "version": "0.0.5",
-          "buildVersion": "5",
-          "size": 23004430,
-          "minOSVersion": "16.0",
-          "downloadURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/jujutsu-rpg-v0.0.5/JujutsuRPG-iOS-0.0.5-unsigned.ipa",
-          "localizedDescription": "Gráficos melhorados.",
-          "date": "2026-12-07",
-          "sha256": "9c93f38c937eebacbe60985c25c920ca3bd23b4710bee64d056a4c9f00a14a03"
-        },
-        {
-          "version": "0.0.4",
-          "buildVersion": "4",
-          "size": 23001092,
-          "minOSVersion": "16.0",
-          "downloadURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/jujutsu-rpg-v0.0.4/JujutsuRPG-iOS-0.0.4-unsigned.ipa",
-          "localizedDescription": "Mapas, chefes, missões, feitiços, som e cross-save.",
-          "date": "2026-12-07",
-          "sha256": "cc6f123aa7293065c748181270f9146052d99a1b5e0eb77ad4fb5e66573d6311"
-        }
-      ],
-      "version": "0.0.5",
-      "versionDate": "2026-12-07",
-      "versionDescription": "Gráficos melhorados.",
-      "downloadURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/jujutsu-rpg-v0.0.5/JujutsuRPG-iOS-0.0.5-unsigned.ipa",
-      "size": 23004430,
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": []
-      }
+     "version": "0.0.5",
+     "buildVersion": "5",
+     "size": 23004430,
+     "minOSVersion": "16.0",
+     "downloadURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/jujutsu-rpg-v0.0.5/JujutsuRPG-iOS-0.0.5-unsigned.ipa",
+     "localizedDescription": "Gráficos melhorados.",
+     "date": "2026-12-07",
+     "sha256": "9c93f38c937eebacbe60985c25c920ca3bd23b4710bee64d056a4c9f00a14a03"
     },
     {
-      "name": "Card Collector",
-      "bundleIdentifier": "br.sugyua.cardcollector",
-      "developerName": "Sugyua",
-      "subtitle": "Protótipo jogável",
-      "localizedDescription": "Colecionador nativo offline com coleção de Dark Souls III, álbuns por raridade, pacotes e venda de cartas.",
-      "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.0.3/icon.png",
-      "tintColor": "#C9A35C",
-      "versions": [
-        {
-          "version": "0.1.6",
-          "buildVersion": "16",
-          "size": 71609258,
-          "minOSVersion": "16.0",
-          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.6/CardCollector-0.1.6.ipa",
-          "localizedDescription": "9 correções: importação de save, economia, metas, fusão, lendário, recompensa diária, apagar progresso, eventos de 2028 e tema claro.",
-          "date": "2026-12-07"
-        },
-        {
-          "version": "0.1.5",
-          "buildVersion": "15",
-          "size": 71602472,
-          "minOSVersion": "16.0",
-          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.5/CardCollector-0.1.5.ipa",
-          "localizedDescription": "Rodapé da carta agora mostra o nome da coleção certa.",
-          "date": "2026-12-07"
-        },
-        {
-          "version": "0.1.4",
-          "buildVersion": "14",
-          "size": 71602335,
-          "minOSVersion": "16.0",
-          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.4/CardCollector-0.1.4.ipa",
-          "localizedDescription": "Brilho animado nas cartas S e SS, criar carta com pó e calendário do mês.",
-          "date": "2026-12-07"
-        },
-        {
-          "version": "0.1.3",
-          "buildVersion": "13",
-          "size": 71546763,
-          "minOSVersion": "16.0",
-          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.3/CardCollector-0.1.3.ipa",
-          "localizedDescription": "10 novidades: conquistas, roleta diária, desafio da semana, evento todo mês, pacote lendário, histórico, favoritas e música de fundo.",
-          "date": "2026-12-07"
-        },
-        {
-          "version": "0.1.2",
-          "buildVersion": "12",
-          "size": 71444412,
-          "minOSVersion": "16.0",
-          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.2/CardCollector-0.1.2.ipa",
-          "localizedDescription": "As 250 cartas agora com ilustração individual: Dark Souls I, II, Bloodborne e Elden Ring ganharam desenhos de verdade.",
-          "date": "2026-12-07"
-        },
-        {
-          "version": "0.1.1",
-          "buildVersion": "11",
-          "size": 10958749,
-          "minOSVersion": "16.0",
-          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.1/CardCollector-0.1.1.ipa",
-          "localizedDescription": "250 cartas em 5 coleções, fusão, missões diárias, carta do dia, sons e evento de Natal.",
-          "date": "2026-12-07"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "10",
-          "size": 10952406,
-          "minOSVersion": "16.0",
-          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.0/CardCollector-0.1.0.ipa",
-          "localizedDescription": "250 cartas em 5 coleções, fusão, missões diárias, carta do dia, sons e evento de Natal.",
-          "date": "2026-12-07"
-        },
-        {
-          "version": "0.0.9",
-          "buildVersion": "9",
-          "size": 10787647,
-          "minOSVersion": "16.0",
-          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.0.9/CardCollector-0.0.9.ipa",
-          "localizedDescription": "As 50 cartas com ilustração individual fiel a Dark Souls III, sem arte provisória.",
-          "date": "2026-12-05"
-        },
-        {
-          "version": "0.0.8",
-          "buildVersion": "8",
-          "size": 2977238,
-          "minOSVersion": "16.0",
-          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.0.8/CardCollector-0.0.8.ipa",
-          "localizedDescription": "Versão de teste com 18 ilustrações individuais e 32 artes provisórias.",
-          "date": "2026-12-05"
-        },
-        {
-          "version": "0.0.7",
-          "buildVersion": "7",
-          "size": 276965,
-          "minOSVersion": "16.0",
-          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.0.7/CardCollector-0.0.7.ipa",
-          "localizedDescription": "Busca e ordenação no álbum, loja renovada, novas conquistas, efeitos SS e abertura de pacotes aprimorada. Arte procedural revisada.",
-          "date": "2026-12-05"
-        },
-        {
-          "version": "0.0.6",
-          "buildVersion": "6",
-          "size": 253151,
-          "minOSVersion": "16.0",
-          "downloadURL": "https://drive.google.com/uc?export=download&id=1tRRq6xTsdzAhWAVziBmeQAMT-RCh1vDm",
-          "localizedDescription": "Molduras por raridade, efeitos holográfico, metalizado e Foil, inclinação das cartas, animações na abertura de pacotes e recompensas. Ilustrações provisórias.",
-          "date": "2026-12-04"
-        },
-        {
-          "version": "0.0.5",
-          "buildVersion": "5",
-          "size": 218310,
-          "minOSVersion": "16.0",
-          "downloadURL": "https://drive.google.com/uc?export=download&id=1qqpl3tzZGaa5Vli9IYe9PNDNOsWo2g-1",
-          "localizedDescription": "50 cartas de Dark Souls III em português, álbum por raridade, página SS destacada, numeração, filtros, favoritos, venda protegida de duplicatas e estatísticas. Ilustrações provisórias.",
-          "date": "2026-12-03"
-        },
-        {
-          "version": "0.0.4",
-          "buildVersion": "4",
-          "date": "2026-12-03",
-          "localizedDescription": "Revelar todas em grade, guardar todas, venda individual, duplicatas e ampliação.",
-          "downloadURL": "https://drive.google.com/uc?export=download&id=1LzM4QfrhJX4_CCM-VBhKA9DEiZ6sg4eb",
-          "size": 162697,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.0.3",
-          "buildVersion": "3",
-          "date": "2026-12-03T23:59:24Z",
-          "localizedDescription": "Álbum paginado, miniaturas, contador de duplicatas, revelação animada, efeitos visuais e ilustrações vetoriais provisórias.",
-          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.0.3/CardCollector-0.0.3.ipa",
-          "size": 138899,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.0.2",
-          "buildVersion": "2",
-          "date": "2026-12-03T23:41:44Z",
-          "localizedDescription": "Pacotes, álbum, raridades, efeitos e economia offline.",
-          "downloadURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/card-collector-v0.0.2/CardCollector-0.0.2.ipa",
-          "size": 56021,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.0.1",
-          "buildVersion": "1",
-          "date": "2026-12-03T04:20:05Z",
-          "localizedDescription": "Teste de instalação, sem jogabilidade.",
-          "downloadURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/card-collector-v0.0.1/CardCollector-0.0.1.ipa",
-          "size": 17463,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "0.1.6",
-      "versionDate": "2026-12-07",
-      "versionDescription": "9 correções: importação de save, economia, metas, fusão, lendário, recompensa diária, apagar progresso, eventos de 2028 e tema claro.",
-      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.6/CardCollector-0.1.6.ipa",
-      "size": 71609258,
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": []
-      }
-    },
-    {
-      "name": "Destinia",
-      "bundleIdentifier": "com.destinia.tcidiagnostic",
-      "developerName": "Sugyua",
-      "subtitle": "RPG — build nativa",
-      "localizedDescription": "Build 47 experimental: relatório de quadros lentos com tempos do jogo e da preparação da imagem, atrasos e pontos de diagnóstico dos engasgos. Envio detalhado depende do servidor de telemetria atualizado. Teste no iPhone pendente.",
-      "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/icon.png",
-      "tintColor": "#A58C58",
-      "versions": [
-        {
-          "version": "0.5.7.47",
-          "buildVersion": "47",
-          "date": "2026-12-09",
-          "localizedDescription": "Build 47 experimental: relatório de quadros lentos com tempos do jogo e da preparação da imagem, atrasos e pontos de diagnóstico dos engasgos. Envio detalhado depende do servidor de telemetria atualizado. Teste no iPhone pendente.",
-          "downloadURL": "https://drive.google.com/uc?export=download&id=1qCiMXm7YNnyHfZlrAp1K9AobiTBqZAlp",
-          "size": 8094239,
-          "minOSVersion": "15.0",
-          "sha256": "623d875badd12993fd53cfffb1914e8887fd1fea4235e793a3d7bdf27c6de567"
-        },
-        {
-          "version": "0.5.7.46",
-          "buildVersion": "46",
-          "date": "2026-12-09",
-          "localizedDescription": "Build 46 experimental: corrige a identificacao da build na telemetria e adiciona pontos de diagnostico para efeitos e carregamento de mapas. Teste no iPhone pendente.",
-          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.46/TCIProbe-iOS-unsigned.ipa",
-          "size": 8092692,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.5.7.45",
-          "buildVersion": "45",
-          "date": "2026-12-08",
-          "localizedDescription": "Build 45 experimental: correção da direção horizontal na animação de monstros. Paridade ARM/nativa validada em 440 casos. Teste no iPhone pendente.",
-          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.45/TCIProbe-iOS-unsigned.ipa",
-          "size": 8090947,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.5.7.44",
-          "buildVersion": "44",
-          "date": "2026-12-08",
-          "localizedDescription": "Build 44 nativa (resto do combate): o que acontece logo depois do golpe — efeito, drop e XP — agora é código nativo. Combate da Fase 6 continua desligado.",
-          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.44/TCIProbe-iOS-unsigned.ipa",
-          "size": 8076373,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.5.7.43",
-          "buildVersion": "43",
-          "date": "2026-12-07",
-          "localizedDescription": "Build 43 nativa (som arrumado + log de crash): os efeitos agora tocam (eram .ogg, que o iPhone não lê, e viraram .m4a) e, se o jogo fechar sozinho, ele mostra o motivo na próxima abertura. Combate nativo continua desligado.",
-          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.43/TCIProbe-iOS-unsigned.ipa",
-          "size": 8058793,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.5.7.42",
-          "buildVersion": "42",
-          "date": "2026-12-07",
-          "localizedDescription": "Build 42 nativa (combate desligado): o combate novo travava no primeiro golpe, então voltou desligado como na 39. O jogo abre e joga normal.",
-          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.42/TCIProbe-iOS-unsigned.ipa",
-          "size": 8136926,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.5.7.41",
-          "buildVersion": "41",
-          "date": "2026-12-07",
-          "localizedDescription": "Build 41 nativa (correcao do crash do primeiro hit): o primeiro golpe travava o jogo; agora o erro vira sem dano e o combate continua. Combate nativo ligado.",
-          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.41/TCIProbe-iOS-unsigned.ipa",
-          "size": 8136919,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.5.7.40",
-          "buildVersion": "40",
-          "date": "2026-12-07",
-          "localizedDescription": "Build 40 nativa (combate nativo ligado): o golpe, o critico e o dano agora rodam nativos, sem o tradutor. Compare o dano e o critico com o original.",
-          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.40/TCIProbe-iOS-unsigned.ipa",
-          "size": 8136049,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.5.7.39",
-          "buildVersion": "39",
-          "date": "2026-12-07",
-          "localizedDescription": "Build 39 nativa (correcao do crash do som ao abrir): o jogo travava no primeiro som e nem abria; agora abre normal. Combate nativo continua desligado.",
-          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.39/TCIProbe-iOS-unsigned.ipa",
-          "size": 8136057,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.5.7.38",
-          "buildVersion": "38",
-          "date": "2026-12-07",
-          "localizedDescription": "Build 38 nativa (Fase 6 integrada, hook desligado): combate nativo junto ao jogo, sem mudar o jogo.",
-          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.38/TCIProbe-iOS-unsigned.ipa",
-          "size": 8135782,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.5.7.37",
-          "buildVersion": "37",
-          "date": "2026-12-07",
-          "localizedDescription": "Build 37 nativa (Fases 2, 3, 5 e 7): som nativo, save com backup, telas nativas e Multi Mode desligado.",
-          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.37/TCIProbe-iOS-unsigned.ipa",
-          "size": 8127827,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.5.7.35",
-          "buildVersion": "35",
-          "date": "2026-12-07",
-          "localizedDescription": "Build 35 nativa (Fase 0): flash do golpe crítico otimizado, buffer RGBA reutilizado, status da telemetria visível na tela e botão NUVEM.",
-          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.35/TCIProbe-iOS-unsigned.ipa",
-          "size": 4711949,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.5.7",
-          "buildVersion": "34",
-          "date": "2026-12-06",
-          "localizedDescription": "Build 34 nativa: conversão RGB565 otimizada, redução de renderizações repetidas e telemetria separada de FPS da lógica e atualizações visuais. Cadência original e saves preservados.",
-          "downloadURL": "https://drive.google.com/uc?export=download&id=1CA36CUQ7fNZehGFOGczNBHLzFlSPn4h_",
-          "size": 4708870,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.5.6",
-          "buildVersion": "33",
-          "size": 4707742,
-          "minOSVersion": "15.0",
-          "downloadURL": "https://drive.google.com/uc?export=download&id=1KV6RxlNx8Edv3NJ3PK3JIHp5wG-MR1zG",
-          "localizedDescription": "Build 33 nativa: leitor QR de telemetria, teste de conexão, configuração manual e contador de FPS na borda preta.",
-          "date": "2026-12-03"
-        },
-        {
-          "version": "0.5.5",
-          "buildVersion": "32",
-          "date": "2026-12-03",
-          "localizedDescription": "Build 32 nativa: diagnósticos ocultos por padrão, configuração por toque de dois dedos, telemetria opcional de FPS, memória e estado térmico para o Google Drive.",
-          "downloadURL": "https://drive.google.com/uc?export=download&id=1xwTu_q0pC-KpsUMV8De_Qj3LqaaiYDhg",
-          "size": 4696721,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.5.5",
-          "buildVersion": "31",
-          "date": "2026-12-03",
-          "localizedDescription": "Versão nativa iOS, build 31, preservada do pacote original. Instalação pelo SideStore ou importação no LiveContainer. Download hospedado no Google Drive; teste de instalação pela fonte pendente.",
-          "downloadURL": "https://drive.google.com/uc?export=download&id=1neSCmioiNQiaLDwjPWs8HaiFtyw3XWtU",
-          "size": 4687894,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "0.5.7.47",
-      "versionDate": "2026-12-09",
-      "versionDescription": "Build 47 experimental: relatório de quadros lentos com tempos do jogo e da preparação da imagem, atrasos e pontos de diagnóstico dos engasgos. Envio detalhado depende do servidor de telemetria atualizado. Teste no iPhone pendente.",
-      "downloadURL": "https://drive.google.com/uc?export=download&id=1qCiMXm7YNnyHfZlrAp1K9AobiTBqZAlp",
-      "size": 8094239,
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": [
-          {
-            "name": "NSCameraUsageDescription",
-            "usageDescription": "Escanear o QR de configuracao da telemetria Destinia."
-          }
-        ]
-      }
-    },
-    {
-      "name": "CompanionStudio",
-      "bundleIdentifier": "br.sugyua.companionstudio",
-      "developerName": "Sugyua",
-      "subtitle": "Chat com IA do PC — protótipo",
-      "localizedDescription": "Abre no iPhone o CompanionStudio que corre no PC (KoboldCpp local). O PC tem de estar ligado, com o KoboldCpp aberto.",
-      "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/companionstudio/icon.png",
-      "tintColor": "#9B7DE5",
-      "versions": [
-        {
-          "version": "0.2.1",
-          "buildVersion": "3",
-          "size": 188353,
-          "minOSVersion": "16.0",
-          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/companionstudio/0.2.1/CompanionStudio-iOS-unsigned.ipa",
-          "localizedDescription": "Texto passa na frente da foto na fila, memória guarda fatos sozinha, rosto da personagem, Fandom atualiza, tocar na foto abre e guarda, limpeza de fotos sem uso e testes arrumados.",
-          "date": "2026-12-07"
-        },
-        {
-          "version": "0.2.0",
-          "buildVersion": "2",
-          "size": 150400,
-          "minOSVersion": "16.0",
-          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/companionstudio/0.2.0/CompanionStudio-iOS-unsigned.ipa",
-          "localizedDescription": "Resposta da IA a aparecer aos poucos, motivo certo quando não liga, Wi-Fi de casa, memória do modelo dobrada, progresso real das fotos e conversas guardadas no iPhone.",
-          "date": "2026-12-07"
-        },
-        {
-          "version": "0.1.0",
-          "buildVersion": "1",
-          "size": 46613,
-          "minOSVersion": "16.0",
-          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/companionstudio/0.1.0/CompanionStudio-iOS-unsigned.ipa",
-          "localizedDescription": "Primeira versão: abre o CompanionStudio do PC no iPhone.",
-          "date": "2026-12-07"
-        }
-      ],
-      "version": "0.2.1",
-      "versionDate": "2026-12-07",
-      "versionDescription": "Texto passa na frente da foto na fila, memória guarda fatos sozinha, rosto da personagem, Fandom atualiza, tocar na foto abre e guarda, limpeza de fotos sem uso e testes arrumados.",
-      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/companionstudio/0.2.1/CompanionStudio-iOS-unsigned.ipa",
-      "size": 188353,
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": []
-      }
+     "version": "0.0.4",
+     "buildVersion": "4",
+     "size": 23001092,
+     "minOSVersion": "16.0",
+     "downloadURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/jujutsu-rpg-v0.0.4/JujutsuRPG-iOS-0.0.4-unsigned.ipa",
+     "localizedDescription": "Mapas, chefes, missões, feitiços, som e cross-save.",
+     "date": "2026-12-07",
+     "sha256": "cc6f123aa7293065c748181270f9146052d99a1b5e0eb77ad4fb5e66573d6311"
     }
-  ],
-  "news": []
+   ],
+   "version": "0.0.5",
+   "versionDate": "2026-12-07",
+   "versionDescription": "Gráficos melhorados.",
+   "downloadURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/jujutsu-rpg-v0.0.5/JujutsuRPG-iOS-0.0.5-unsigned.ipa",
+   "size": 23004430,
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": []
+   }
+  },
+  {
+   "name": "Card Collector",
+   "bundleIdentifier": "br.sugyua.cardcollector",
+   "developerName": "Sugyua",
+   "subtitle": "Protótipo jogável",
+   "localizedDescription": "Colecionador nativo offline com coleção de Dark Souls III, álbuns por raridade, pacotes e venda de cartas.",
+   "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.0.3/icon.png",
+   "tintColor": "#C9A35C",
+   "versions": [
+    {
+     "version": "0.1.6",
+     "buildVersion": "16",
+     "size": 71609258,
+     "minOSVersion": "16.0",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.6/CardCollector-0.1.6.ipa",
+     "localizedDescription": "9 correções: importação de save, economia, metas, fusão, lendário, recompensa diária, apagar progresso, eventos de 2028 e tema claro.",
+     "date": "2026-12-07"
+    },
+    {
+     "version": "0.1.5",
+     "buildVersion": "15",
+     "size": 71602472,
+     "minOSVersion": "16.0",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.5/CardCollector-0.1.5.ipa",
+     "localizedDescription": "Rodapé da carta agora mostra o nome da coleção certa.",
+     "date": "2026-12-07"
+    },
+    {
+     "version": "0.1.4",
+     "buildVersion": "14",
+     "size": 71602335,
+     "minOSVersion": "16.0",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.4/CardCollector-0.1.4.ipa",
+     "localizedDescription": "Brilho animado nas cartas S e SS, criar carta com pó e calendário do mês.",
+     "date": "2026-12-07"
+    },
+    {
+     "version": "0.1.3",
+     "buildVersion": "13",
+     "size": 71546763,
+     "minOSVersion": "16.0",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.3/CardCollector-0.1.3.ipa",
+     "localizedDescription": "10 novidades: conquistas, roleta diária, desafio da semana, evento todo mês, pacote lendário, histórico, favoritas e música de fundo.",
+     "date": "2026-12-07"
+    },
+    {
+     "version": "0.1.2",
+     "buildVersion": "12",
+     "size": 71444412,
+     "minOSVersion": "16.0",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.2/CardCollector-0.1.2.ipa",
+     "localizedDescription": "As 250 cartas agora com ilustração individual: Dark Souls I, II, Bloodborne e Elden Ring ganharam desenhos de verdade.",
+     "date": "2026-12-07"
+    },
+    {
+     "version": "0.1.1",
+     "buildVersion": "11",
+     "size": 10958749,
+     "minOSVersion": "16.0",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.1/CardCollector-0.1.1.ipa",
+     "localizedDescription": "250 cartas em 5 coleções, fusão, missões diárias, carta do dia, sons e evento de Natal.",
+     "date": "2026-12-07"
+    },
+    {
+     "version": "0.1.0",
+     "buildVersion": "10",
+     "size": 10952406,
+     "minOSVersion": "16.0",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.0/CardCollector-0.1.0.ipa",
+     "localizedDescription": "250 cartas em 5 coleções, fusão, missões diárias, carta do dia, sons e evento de Natal.",
+     "date": "2026-12-07"
+    },
+    {
+     "version": "0.0.9",
+     "buildVersion": "9",
+     "size": 10787647,
+     "minOSVersion": "16.0",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.0.9/CardCollector-0.0.9.ipa",
+     "localizedDescription": "As 50 cartas com ilustração individual fiel a Dark Souls III, sem arte provisória.",
+     "date": "2026-12-05"
+    },
+    {
+     "version": "0.0.8",
+     "buildVersion": "8",
+     "size": 2977238,
+     "minOSVersion": "16.0",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.0.8/CardCollector-0.0.8.ipa",
+     "localizedDescription": "Versão de teste com 18 ilustrações individuais e 32 artes provisórias.",
+     "date": "2026-12-05"
+    },
+    {
+     "version": "0.0.7",
+     "buildVersion": "7",
+     "size": 276965,
+     "minOSVersion": "16.0",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.0.7/CardCollector-0.0.7.ipa",
+     "localizedDescription": "Busca e ordenação no álbum, loja renovada, novas conquistas, efeitos SS e abertura de pacotes aprimorada. Arte procedural revisada.",
+     "date": "2026-12-05"
+    },
+    {
+     "version": "0.0.6",
+     "buildVersion": "6",
+     "size": 253151,
+     "minOSVersion": "16.0",
+     "downloadURL": "https://drive.google.com/uc?export=download&id=1tRRq6xTsdzAhWAVziBmeQAMT-RCh1vDm",
+     "localizedDescription": "Molduras por raridade, efeitos holográfico, metalizado e Foil, inclinação das cartas, animações na abertura de pacotes e recompensas. Ilustrações provisórias.",
+     "date": "2026-12-04"
+    },
+    {
+     "version": "0.0.5",
+     "buildVersion": "5",
+     "size": 218310,
+     "minOSVersion": "16.0",
+     "downloadURL": "https://drive.google.com/uc?export=download&id=1qqpl3tzZGaa5Vli9IYe9PNDNOsWo2g-1",
+     "localizedDescription": "50 cartas de Dark Souls III em português, álbum por raridade, página SS destacada, numeração, filtros, favoritos, venda protegida de duplicatas e estatísticas. Ilustrações provisórias.",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "0.0.4",
+     "buildVersion": "4",
+     "date": "2026-12-03",
+     "localizedDescription": "Revelar todas em grade, guardar todas, venda individual, duplicatas e ampliação.",
+     "downloadURL": "https://drive.google.com/uc?export=download&id=1LzM4QfrhJX4_CCM-VBhKA9DEiZ6sg4eb",
+     "size": 162697,
+     "minOSVersion": "16.0"
+    },
+    {
+     "version": "0.0.3",
+     "buildVersion": "3",
+     "date": "2026-12-03T23:59:24Z",
+     "localizedDescription": "Álbum paginado, miniaturas, contador de duplicatas, revelação animada, efeitos visuais e ilustrações vetoriais provisórias.",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.0.3/CardCollector-0.0.3.ipa",
+     "size": 138899,
+     "minOSVersion": "16.0"
+    },
+    {
+     "version": "0.0.2",
+     "buildVersion": "2",
+     "date": "2026-12-03T23:41:44Z",
+     "localizedDescription": "Pacotes, álbum, raridades, efeitos e economia offline.",
+     "downloadURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/card-collector-v0.0.2/CardCollector-0.0.2.ipa",
+     "size": 56021,
+     "minOSVersion": "16.0"
+    },
+    {
+     "version": "0.0.1",
+     "buildVersion": "1",
+     "date": "2026-12-03T04:20:05Z",
+     "localizedDescription": "Teste de instalação, sem jogabilidade.",
+     "downloadURL": "https://github.com/sugyua/jujutsu-rpg/releases/download/card-collector-v0.0.1/CardCollector-0.0.1.ipa",
+     "size": 17463,
+     "minOSVersion": "16.0"
+    }
+   ],
+   "version": "0.1.6",
+   "versionDate": "2026-12-07",
+   "versionDescription": "9 correções: importação de save, economia, metas, fusão, lendário, recompensa diária, apagar progresso, eventos de 2028 e tema claro.",
+   "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/card-collector/0.1.6/CardCollector-0.1.6.ipa",
+   "size": 71609258,
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": []
+   }
+  },
+  {
+   "name": "Destinia",
+   "bundleIdentifier": "com.destinia.tcidiagnostic",
+   "developerName": "Sugyua",
+   "subtitle": "RPG — build nativa",
+   "localizedDescription": "Build 48: fila de reenvio da telemetria — se a conexao falhar, os relatorios ficam guardados no iPhone e sao mandados de novo quando a conexao voltar, inclusive o que falhou antes. Resumo periodico fora da fila do jogo para ajudar o FPS (meta 16 FPS). Teste no iPhone: copia do save antes, instalar por cima sem apagar.",
+   "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/icon.png",
+   "tintColor": "#A58C58",
+   "versions": [
+    {
+     "version": "0.5.7.48",
+     "buildVersion": "48",
+     "date": "2026-12-12",
+     "localizedDescription": "Build 48: fila de reenvio da telemetria — se a conexao falhar, os relatorios ficam guardados no iPhone e sao mandados de novo quando a conexao voltar, inclusive o que falhou antes. Resumo periodico fora da fila do jogo para ajudar o FPS (meta 16 FPS). Teste no iPhone: copia do save antes, instalar por cima sem apagar.",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.48/TCIProbe-iOS-unsigned.ipa",
+     "size": 8099039,
+     "minOSVersion": "15.0",
+     "sha256": "1fed647c402054e49f67c15b07ab94c3305804faf17cfcbbe80ff2506fda084d"
+    },
+    {
+     "version": "0.5.7.47",
+     "buildVersion": "47",
+     "date": "2026-12-09",
+     "localizedDescription": "Build 47 experimental: relatório de quadros lentos com tempos do jogo e da preparação da imagem, atrasos e pontos de diagnóstico dos engasgos. Envio detalhado depende do servidor de telemetria atualizado. Teste no iPhone pendente.",
+     "downloadURL": "https://drive.google.com/uc?export=download&id=1qCiMXm7YNnyHfZlrAp1K9AobiTBqZAlp",
+     "size": 8094239,
+     "minOSVersion": "15.0",
+     "sha256": "623d875badd12993fd53cfffb1914e8887fd1fea4235e793a3d7bdf27c6de567"
+    },
+    {
+     "version": "0.5.7.46",
+     "buildVersion": "46",
+     "date": "2026-12-09",
+     "localizedDescription": "Build 46 experimental: corrige a identificacao da build na telemetria e adiciona pontos de diagnostico para efeitos e carregamento de mapas. Teste no iPhone pendente.",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.46/TCIProbe-iOS-unsigned.ipa",
+     "size": 8092692,
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "0.5.7.45",
+     "buildVersion": "45",
+     "date": "2026-12-08",
+     "localizedDescription": "Build 45 experimental: correção da direção horizontal na animação de monstros. Paridade ARM/nativa validada em 440 casos. Teste no iPhone pendente.",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.45/TCIProbe-iOS-unsigned.ipa",
+     "size": 8090947,
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "0.5.7.44",
+     "buildVersion": "44",
+     "date": "2026-12-08",
+     "localizedDescription": "Build 44 nativa (resto do combate): o que acontece logo depois do golpe — efeito, drop e XP — agora é código nativo. Combate da Fase 6 continua desligado.",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.44/TCIProbe-iOS-unsigned.ipa",
+     "size": 8076373,
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "0.5.7.43",
+     "buildVersion": "43",
+     "date": "2026-12-07",
+     "localizedDescription": "Build 43 nativa (som arrumado + log de crash): os efeitos agora tocam (eram .ogg, que o iPhone não lê, e viraram .m4a) e, se o jogo fechar sozinho, ele mostra o motivo na próxima abertura. Combate nativo continua desligado.",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.43/TCIProbe-iOS-unsigned.ipa",
+     "size": 8058793,
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "0.5.7.42",
+     "buildVersion": "42",
+     "date": "2026-12-07",
+     "localizedDescription": "Build 42 nativa (combate desligado): o combate novo travava no primeiro golpe, então voltou desligado como na 39. O jogo abre e joga normal.",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.42/TCIProbe-iOS-unsigned.ipa",
+     "size": 8136926,
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "0.5.7.41",
+     "buildVersion": "41",
+     "date": "2026-12-07",
+     "localizedDescription": "Build 41 nativa (correcao do crash do primeiro hit): o primeiro golpe travava o jogo; agora o erro vira sem dano e o combate continua. Combate nativo ligado.",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.41/TCIProbe-iOS-unsigned.ipa",
+     "size": 8136919,
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "0.5.7.40",
+     "buildVersion": "40",
+     "date": "2026-12-07",
+     "localizedDescription": "Build 40 nativa (combate nativo ligado): o golpe, o critico e o dano agora rodam nativos, sem o tradutor. Compare o dano e o critico com o original.",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.40/TCIProbe-iOS-unsigned.ipa",
+     "size": 8136049,
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "0.5.7.39",
+     "buildVersion": "39",
+     "date": "2026-12-07",
+     "localizedDescription": "Build 39 nativa (correcao do crash do som ao abrir): o jogo travava no primeiro som e nem abria; agora abre normal. Combate nativo continua desligado.",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.39/TCIProbe-iOS-unsigned.ipa",
+     "size": 8136057,
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "0.5.7.38",
+     "buildVersion": "38",
+     "date": "2026-12-07",
+     "localizedDescription": "Build 38 nativa (Fase 6 integrada, hook desligado): combate nativo junto ao jogo, sem mudar o jogo.",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.38/TCIProbe-iOS-unsigned.ipa",
+     "size": 8135782,
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "0.5.7.37",
+     "buildVersion": "37",
+     "date": "2026-12-07",
+     "localizedDescription": "Build 37 nativa (Fases 2, 3, 5 e 7): som nativo, save com backup, telas nativas e Multi Mode desligado.",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.37/TCIProbe-iOS-unsigned.ipa",
+     "size": 8127827,
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "0.5.7.35",
+     "buildVersion": "35",
+     "date": "2026-12-07",
+     "localizedDescription": "Build 35 nativa (Fase 0): flash do golpe crítico otimizado, buffer RGBA reutilizado, status da telemetria visível na tela e botão NUVEM.",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.35/TCIProbe-iOS-unsigned.ipa",
+     "size": 4711949,
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "0.5.7",
+     "buildVersion": "34",
+     "date": "2026-12-06",
+     "localizedDescription": "Build 34 nativa: conversão RGB565 otimizada, redução de renderizações repetidas e telemetria separada de FPS da lógica e atualizações visuais. Cadência original e saves preservados.",
+     "downloadURL": "https://drive.google.com/uc?export=download&id=1CA36CUQ7fNZehGFOGczNBHLzFlSPn4h_",
+     "size": 4708870,
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "0.5.6",
+     "buildVersion": "33",
+     "size": 4707742,
+     "minOSVersion": "15.0",
+     "downloadURL": "https://drive.google.com/uc?export=download&id=1KV6RxlNx8Edv3NJ3PK3JIHp5wG-MR1zG",
+     "localizedDescription": "Build 33 nativa: leitor QR de telemetria, teste de conexão, configuração manual e contador de FPS na borda preta.",
+     "date": "2026-12-03"
+    },
+    {
+     "version": "0.5.5",
+     "buildVersion": "32",
+     "date": "2026-12-03",
+     "localizedDescription": "Build 32 nativa: diagnósticos ocultos por padrão, configuração por toque de dois dedos, telemetria opcional de FPS, memória e estado térmico para o Google Drive.",
+     "downloadURL": "https://drive.google.com/uc?export=download&id=1xwTu_q0pC-KpsUMV8De_Qj3LqaaiYDhg",
+     "size": 4696721,
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "0.5.5",
+     "buildVersion": "31",
+     "date": "2026-12-03",
+     "localizedDescription": "Versão nativa iOS, build 31, preservada do pacote original. Instalação pelo SideStore ou importação no LiveContainer. Download hospedado no Google Drive; teste de instalação pela fonte pendente.",
+     "downloadURL": "https://drive.google.com/uc?export=download&id=1neSCmioiNQiaLDwjPWs8HaiFtyw3XWtU",
+     "size": 4687894,
+     "minOSVersion": "15.0"
+    }
+   ],
+   "version": "0.5.7.48",
+   "versionDate": "2026-12-12",
+   "versionDescription": "Build 48: fila de reenvio da telemetria — se a conexao falhar, os relatorios ficam guardados no iPhone e sao mandados de novo quando a conexao voltar, inclusive o que falhou antes. Resumo periodico fora da fila do jogo para ajudar o FPS (meta 16 FPS). Teste no iPhone: copia do save antes, instalar por cima sem apagar.",
+   "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.48/TCIProbe-iOS-unsigned.ipa",
+   "size": 8099039,
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": [
+     {
+      "name": "NSCameraUsageDescription",
+      "usageDescription": "Escanear o QR de configuracao da telemetria Destinia."
+     }
+    ]
+   }
+  },
+  {
+   "name": "CompanionStudio",
+   "bundleIdentifier": "br.sugyua.companionstudio",
+   "developerName": "Sugyua",
+   "subtitle": "Chat com IA do PC — protótipo",
+   "localizedDescription": "Abre no iPhone o CompanionStudio que corre no PC (KoboldCpp local). O PC tem de estar ligado, com o KoboldCpp aberto.",
+   "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/companionstudio/icon.png",
+   "tintColor": "#9B7DE5",
+   "versions": [
+    {
+     "version": "0.2.1",
+     "buildVersion": "3",
+     "size": 188353,
+     "minOSVersion": "16.0",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/companionstudio/0.2.1/CompanionStudio-iOS-unsigned.ipa",
+     "localizedDescription": "Texto passa na frente da foto na fila, memória guarda fatos sozinha, rosto da personagem, Fandom atualiza, tocar na foto abre e guarda, limpeza de fotos sem uso e testes arrumados.",
+     "date": "2026-12-07"
+    },
+    {
+     "version": "0.2.0",
+     "buildVersion": "2",
+     "size": 150400,
+     "minOSVersion": "16.0",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/companionstudio/0.2.0/CompanionStudio-iOS-unsigned.ipa",
+     "localizedDescription": "Resposta da IA a aparecer aos poucos, motivo certo quando não liga, Wi-Fi de casa, memória do modelo dobrada, progresso real das fotos e conversas guardadas no iPhone.",
+     "date": "2026-12-07"
+    },
+    {
+     "version": "0.1.0",
+     "buildVersion": "1",
+     "size": 46613,
+     "minOSVersion": "16.0",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/companionstudio/0.1.0/CompanionStudio-iOS-unsigned.ipa",
+     "localizedDescription": "Primeira versão: abre o CompanionStudio do PC no iPhone.",
+     "date": "2026-12-07"
+    }
+   ],
+   "version": "0.2.1",
+   "versionDate": "2026-12-07",
+   "versionDescription": "Texto passa na frente da foto na fila, memória guarda fatos sozinha, rosto da personagem, Fandom atualiza, tocar na foto abre e guarda, limpeza de fotos sem uso e testes arrumados.",
+   "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/companionstudio/0.2.1/CompanionStudio-iOS-unsigned.ipa",
+   "size": 188353,
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": []
+   }
+  }
+ ],
+ "news": []
 }
