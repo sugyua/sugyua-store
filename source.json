@@ -425,36 +425,6 @@
         "entitlements": [],
         "privacy": []
       }
-    },
-    {
-      "name": "GunboundM Aimbot",
-      "bundleIdentifier": "com.sugyua.gunboundm.aimlab",
-      "developerName": "Sugyua",
-      "subtitle": "Treinador de trajetórias",
-      "localizedDescription": "Treinador offline para gravações de GunboundM. Selecione um quadro, leia os textos reconhecidos e ajuste a trajetória estimada por ângulo, direção e força.",
-      "iconURL": "https://github.com/sugyua.png",
-      "tintColor": "008CA3",
-      "versions": [
-        {
-          "version": "0.0.1",
-          "buildVersion": "1",
-          "date": "2026-12-10T01:23:25Z",
-          "minOSVersion": "17.0",
-          "size": 46533,
-          "downloadURL": "https://github.com/sugyua/gunboundm-aimbot/releases/download/v0.0.1/GunboundM-0.0.1.ipa",
-          "sha256": "e5f920ef96b78d7628fa0669dbfd184e4254f41d8700144e59dfa0e1c5fbec0a",
-          "localizedDescription": "Treinador offline para gravações de GunboundM. Selecione um quadro, leia os textos reconhecidos e ajuste a trajetória estimada por ângulo, direção e força."
-        }
-      ],
-      "version": "0.0.1",
-      "versionDate": "2026-12-10T01:23:25Z",
-      "versionDescription": "Treinador offline para gravações de GunboundM. Selecione um quadro, leia os textos reconhecidos e ajuste a trajetória estimada por ângulo, direção e força.",
-      "downloadURL": "https://github.com/sugyua/gunboundm-aimbot/releases/download/v0.0.1/GunboundM-0.0.1.ipa",
-      "size": 46533,
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
     }
   ],
   "news": []
