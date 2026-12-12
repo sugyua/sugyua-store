@@ -214,10 +214,20 @@
       "bundleIdentifier": "com.destinia.tcidiagnostic",
       "developerName": "Sugyua",
       "subtitle": "RPG — build nativa",
-      "localizedDescription": "Build 49: corrige o envio da telemetria — o servidor antigo recusava os lotes da build 48 (erro_interno) e a fila nunca esvaziava. Agora envia em formato simples, em lotes menores que dividem ate isolar qualquer relatorio problematico, sem apagar nada. Teste: copia do save antes, instalar por cima sem apagar, ativar a NUVEM e ver a fila cair para zero.",
+      "localizedDescription": "Build 50: corrige o servidor de telemetria (a planilha recusava os lotes reais com erro_interno e a fila so crescia) e o jogo para de acumular relatorios enquanto o servidor nao e atualizado — tela clara, nada perdido. Tambem mede o tempo por regiao do jogo para atacar o FPS (meta 16 FPS). Teste: copia do save antes, instalar por cima sem apagar, atualizar o servidor no Apps Script editando a implantacao existente, depois NUVEM > Testar e ativar e ver a fila cair para zero; jogar 10 min na mesma cena e comparar o FPS.",
       "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/icon.png",
       "tintColor": "#A58C58",
       "versions": [
+        {
+          "version": "0.5.7.50",
+          "buildVersion": "50",
+          "date": "2026-12-12",
+          "localizedDescription": "Build 50: corrige o servidor de telemetria (a planilha recusava os lotes reais com erro_interno e a fila so crescia) e o jogo para de acumular relatorios enquanto o servidor nao e atualizado — tela clara, nada perdido. Tambem mede o tempo por regiao do jogo para atacar o FPS (meta 16 FPS). Teste: copia do save antes, instalar por cima sem apagar, atualizar o servidor no Apps Script editando a implantacao existente, depois NUVEM > Testar e ativar e ver a fila cair para zero; jogar 10 min na mesma cena e comparar o FPS.",
+          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.50/TCIProbe-iOS-unsigned.ipa",
+          "size": 8107400,
+          "minOSVersion": "15.0",
+          "sha256": "9ec839c94faa7f812db8b720c055883590f6d994e2719e34d2e18db9f7a71d76"
+        },
         {
           "version": "0.5.7.49",
           "buildVersion": "49",
@@ -384,11 +394,11 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.5.7.49",
+      "version": "0.5.7.50",
       "versionDate": "2026-12-12",
-      "versionDescription": "Build 49: corrige o envio da telemetria — o servidor antigo recusava os lotes da build 48 (erro_interno) e a fila nunca esvaziava. Agora envia em formato simples, em lotes menores que dividem ate isolar qualquer relatorio problematico, sem apagar nada. Teste: copia do save antes, instalar por cima sem apagar, ativar a NUVEM e ver a fila cair para zero.",
-      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.49/TCIProbe-iOS-unsigned.ipa",
-      "size": 8101168,
+      "versionDescription": "Build 50: corrige o servidor de telemetria (a planilha recusava os lotes reais com erro_interno e a fila so crescia) e o jogo para de acumular relatorios enquanto o servidor nao e atualizado — tela clara, nada perdido. Tambem mede o tempo por regiao do jogo para atacar o FPS (meta 16 FPS). Teste: copia do save antes, instalar por cima sem apagar, atualizar o servidor no Apps Script editando a implantacao existente, depois NUVEM > Testar e ativar e ver a fila cair para zero; jogar 10 min na mesma cena e comparar o FPS.",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.50/TCIProbe-iOS-unsigned.ipa",
+      "size": 8107400,
       "appPermissions": {
         "entitlements": [],
         "privacy": [
