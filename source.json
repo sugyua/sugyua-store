@@ -15,6 +15,16 @@
       "tintColor": "#39FF8C",
       "versions": [
         {
+          "version": "0.1.2",
+          "buildVersion": "3",
+          "size": 136827,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/sugyua/umbra-haylou-ios/releases/download/umbra-haylou-v0.1.2/UmbraHaylou-iOS-unsigned.ipa",
+          "localizedDescription": "Log ao vivo para o PC via Tailscale: o Ultron acompanha o Bluetooth em tempo real.",
+          "date": "2026-12-27",
+          "sha256": "f2c2e50bebdfc8d57ff820b3b94a3fba68066df1422ab28c36dc9cbbefdfa886"
+        },
+        {
           "version": "0.1.1",
           "buildVersion": "2",
           "size": 136845,
@@ -35,11 +45,11 @@
           "sha256": "275f371c070128c23d3dd057ef29e180e9661cadb554376a47c34907a6679912"
         }
       ],
-      "version": "0.1.1",
+      "version": "0.1.2",
       "versionDate": "2026-12-27",
-      "versionDescription": "Log ao vivo para o Ultron: o app envia o log do Bluetooth em tempo real.",
-      "downloadURL": "https://github.com/sugyua/umbra-haylou-ios/releases/download/umbra-haylou-v0.1.1/UmbraHaylou-iOS-unsigned.ipa",
-      "size": 136845,
+      "versionDescription": "Log ao vivo para o PC via Tailscale: o Ultron acompanha o Bluetooth em tempo real.",
+      "downloadURL": "https://github.com/sugyua/umbra-haylou-ios/releases/download/umbra-haylou-v0.1.2/UmbraHaylou-iOS-unsigned.ipa",
+      "size": 136827,
       "appPermissions": {
         "entitlements": [],
         "privacy": [
