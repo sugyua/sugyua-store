@@ -15,6 +15,16 @@
       "tintColor": "#39FF8C",
       "versions": [
         {
+          "version": "0.1.1",
+          "buildVersion": "2",
+          "size": 136845,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/sugyua/umbra-haylou-ios/releases/download/umbra-haylou-v0.1.1/UmbraHaylou-iOS-unsigned.ipa",
+          "localizedDescription": "Log ao vivo para o Ultron: o app envia o log do Bluetooth em tempo real.",
+          "date": "2026-12-27",
+          "sha256": "73fcf5dbf2b171ebb57fb0d0420fff322e19f249a8240bbe08256777b613febc"
+        },
+        {
           "version": "0.1.0",
           "buildVersion": "1",
           "size": 131312,
@@ -25,11 +35,11 @@
           "sha256": "275f371c070128c23d3dd057ef29e180e9661cadb554376a47c34907a6679912"
         }
       ],
-      "version": "0.1.0",
+      "version": "0.1.1",
       "versionDate": "2026-12-27",
-      "versionDescription": "Primeira versao: conexao BLE com o LS23, log do protocolo e previa animada UMBRA-01.",
-      "downloadURL": "https://github.com/sugyua/umbra-haylou-ios/releases/download/umbra-haylou-v0.1.0/UmbraHaylou-iOS-unsigned.ipa",
-      "size": 131312,
+      "versionDescription": "Log ao vivo para o Ultron: o app envia o log do Bluetooth em tempo real.",
+      "downloadURL": "https://github.com/sugyua/umbra-haylou-ios/releases/download/umbra-haylou-v0.1.1/UmbraHaylou-iOS-unsigned.ipa",
+      "size": 136845,
       "appPermissions": {
         "entitlements": [],
         "privacy": [
