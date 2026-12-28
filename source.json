@@ -15,6 +15,16 @@
       "tintColor": "#39FF8C",
       "versions": [
         {
+          "version": "0.1.7",
+          "buildVersion": "8",
+          "size": 181777,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/sugyua/umbra-haylou-ios/releases/download/umbra-haylou-v0.1.7/UmbraHaylou-iOS-unsigned.ipa",
+          "localizedDescription": "Canal de ordens do PC + pede bateria/BPM/passos e interpreta respostas.",
+          "date": "2026-12-27",
+          "sha256": "77aaa6c3d3eedb6b82a73968560b33c22d6f54d9456e4a41d765f52136969518"
+        },
+        {
           "version": "0.1.6",
           "buildVersion": "7",
           "size": 178929,
@@ -75,11 +85,11 @@
           "sha256": "275f371c070128c23d3dd057ef29e180e9661cadb554376a47c34907a6679912"
         }
       ],
-      "version": "0.1.6",
+      "version": "0.1.7",
       "versionDate": "2026-12-27",
       "versionDescription": "Canal de ordens do PC + pede bateria/BPM/passos e interpreta respostas.",
-      "downloadURL": "https://github.com/sugyua/umbra-haylou-ios/releases/download/umbra-haylou-v0.1.6/UmbraHaylou-iOS-unsigned.ipa",
-      "size": 178929,
+      "downloadURL": "https://github.com/sugyua/umbra-haylou-ios/releases/download/umbra-haylou-v0.1.7/UmbraHaylou-iOS-unsigned.ipa",
+      "size": 181777,
       "appPermissions": {
         "entitlements": [],
         "privacy": [
