@@ -15,6 +15,16 @@
       "tintColor": "#39FF8C",
       "versions": [
         {
+          "version": "0.1.4",
+          "buildVersion": "5",
+          "size": 156191,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/sugyua/umbra-haylou-ios/releases/download/umbra-haylou-v0.1.4/UmbraHaylou-iOS-unsigned.ipa",
+          "localizedDescription": "Canal de ordens do PC + pede bateria/BPM/passos e interpreta respostas.",
+          "date": "2026-12-27",
+          "sha256": "a334d8ca37f2950f492859402d9229753b1fcaf6aecccdcb09322bcb8221343d"
+        },
+        {
           "version": "0.1.2",
           "buildVersion": "3",
           "size": 136827,
@@ -45,11 +55,11 @@
           "sha256": "275f371c070128c23d3dd057ef29e180e9661cadb554376a47c34907a6679912"
         }
       ],
-      "version": "0.1.2",
+      "version": "0.1.4",
       "versionDate": "2026-12-27",
-      "versionDescription": "Log ao vivo para o PC via Tailscale: o Ultron acompanha o Bluetooth em tempo real.",
-      "downloadURL": "https://github.com/sugyua/umbra-haylou-ios/releases/download/umbra-haylou-v0.1.2/UmbraHaylou-iOS-unsigned.ipa",
-      "size": 136827,
+      "versionDescription": "Canal de ordens do PC + pede bateria/BPM/passos e interpreta respostas.",
+      "downloadURL": "https://github.com/sugyua/umbra-haylou-ios/releases/download/umbra-haylou-v0.1.4/UmbraHaylou-iOS-unsigned.ipa",
+      "size": 156191,
       "appPermissions": {
         "entitlements": [],
         "privacy": [
