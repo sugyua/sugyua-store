@@ -6,6 +6,41 @@
   "tintColor": "#9B7DE5",
   "apps": [
     {
+      "name": "Umbra Haylou",
+      "bundleIdentifier": "br.sugyua.umbrahaylou",
+      "developerName": "Sugyua",
+      "subtitle": "Haylou Solar Ultra no iPhone",
+      "localizedDescription": "Fase 1: busca e conecta no Haylou Solar Ultra (LS23) por Bluetooth, lista servicos/caracteristicas, le bateria e batimento e gera log do protocolo. Aba Mostrador com a UMBRA-01 animada (Umbrella/ECG/DNA). Envio do mostrador ao relogio na fase 2.",
+      "iconURL": "https://github.com/sugyua/umbra-haylou-ios/releases/download/umbra-haylou-v0.1.0/icon.png",
+      "tintColor": "#39FF8C",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "size": 131312,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/sugyua/umbra-haylou-ios/releases/download/umbra-haylou-v0.1.0/UmbraHaylou-iOS-unsigned.ipa",
+          "localizedDescription": "Primeira versao: conexao BLE com o LS23, log do protocolo e previa animada UMBRA-01.",
+          "date": "2026-12-27",
+          "sha256": "275f371c070128c23d3dd057ef29e180e9661cadb554376a47c34907a6679912"
+        }
+      ],
+      "version": "0.1.0",
+      "versionDate": "2026-12-27",
+      "versionDescription": "Primeira versao: conexao BLE com o LS23, log do protocolo e previa animada UMBRA-01.",
+      "downloadURL": "https://github.com/sugyua/umbra-haylou-ios/releases/download/umbra-haylou-v0.1.0/UmbraHaylou-iOS-unsigned.ipa",
+      "size": 131312,
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": [
+          {
+            "name": "NSBluetoothAlwaysUsageDescription",
+            "usageDescription": "Conectar no Haylou Solar Ultra para ler bateria/batimento e enviar o mostrador UMBRA-01."
+          }
+        ]
+      }
+    },
+    {
       "name": "Jujutsu RPG",
       "bundleIdentifier": "br.sugyua.jujutsurpg",
       "developerName": "Sugyua",
