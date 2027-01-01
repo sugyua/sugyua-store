@@ -689,6 +689,16 @@
    },
    "versions": [
     {
+      "version": "0.5.7.67",
+      "buildVersion": "67",
+      "date": "2027-01-01",
+      "localizedDescription": "Build 67 (item 5 de 10): teleporte com cara de atualizacao oficial — botao VIAGEM na fileira de diagnostico abre a tela TELEPORTE (caixa escura, moldura dourada, portal pixel, titulo laranja). So funciona estando numa cidade segura, igual ao Mago dos Bosses do PC: 5 cidades gratis e 10 chefes com o custo em ouro do PC, confirmacao em 2 toques, ouro cobrado so se o teleporte der certo e aviso pixelado no HUD. Fora de cidade a tela avisa e nao confirma. Save intacto. Instalar por cima sem apagar, ir a uma cidade e testar VIAGEM.",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/Destinia-PC-0.5.7.67.ipa",
+      "size": 8255155,
+      "minOSVersion": "15.0",
+      "sha256": "93ca0f00c1d736a1f5305e978596b00b49a9b54182a68a6e24ae1fedaeb6b552"
+    },
+    {
       "version": "0.5.7.66",
       "buildVersion": "66",
       "date": "2027-01-01",
