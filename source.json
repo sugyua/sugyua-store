@@ -669,15 +669,15 @@
    "name": "Destinia PC (compilado no PC)",
    "bundleIdentifier": "com.destinia.tcidiagnostic",
    "developerName": "Sugyua",
-   "subtitle": "RPG — build 55.1 compilada no Windows",
-   "localizedDescription": "Mesma build 55 do Destinia, compilada no PC Windows com xcross/LLVM, sem Xcode e sem Mac. Versao 55.1 corrige o fechamento na abertura: o iOS 27 mata app linkado com SDK 27.3 sem scene lifecycle (EXC_BREAKPOINT em UIApplicationEvaluateRuntimeIssueForNoSceneLifecycleAdoption, visto nos relatorios de crash); esta build carimba sdk_version 18.5, igual a oficial do GitHub Actions. Mesmo bundle: instala por cima do Destinia sem apagar o app, save preservado. Teste: abrir, trocar de menu, dar golpe critico e entrar/sair de cutscene; a ponte deve mostrar build 55.",
+   "subtitle": "RPG — build 56 compilada no Windows, telemetria pronta",
+   "localizedDescription": "Build 56 do Destinia compilada no PC Windows (xcross/LLVM, sem Xcode), ja com a telemetria configurada de fabrica: nao precisa escanear QR nem colar URL/token, e a configuracao nao some ao reinstalar. Configuracao manual, se existir, continua tendo prioridade. Mesmo bundle: instala por cima sem apagar o app, save preservado. Teste: abrir e jogar uns 2 minutos; os logs devem chegar sozinhos. Ponte deve mostrar build 56.",
    "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/icon.png",
    "tintColor": "#A58C58",
-   "version": "0.5.7.55.1",
+   "version": "0.5.7.56",
    "versionDate": "2027-01-01",
-   "versionDescription": "Mesma build 55 do Destinia, compilada no PC Windows com xcross/LLVM, sem Xcode e sem Mac. Versao 55.1 corrige o fechamento na abertura: o iOS 27 mata app linkado com SDK 27.3 sem scene lifecycle (EXC_BREAKPOINT em UIApplicationEvaluateRuntimeIssueForNoSceneLifecycleAdoption, visto nos relatorios de crash); esta build carimba sdk_version 18.5, igual a oficial do GitHub Actions. Mesmo bundle: instala por cima do Destinia sem apagar o app, save preservado. Teste: abrir, trocar de menu, dar golpe critico e entrar/sair de cutscene; a ponte deve mostrar build 55.",
-   "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia-pc/0.5.7.55.1/Destinia-PC-0.5.7.55.1.ipa",
-   "size": 8145603,
+   "versionDescription": "Build 56 do Destinia compilada no PC Windows (xcross/LLVM, sem Xcode), ja com a telemetria configurada de fabrica: nao precisa escanear QR nem colar URL/token, e a configuracao nao some ao reinstalar. Configuracao manual, se existir, continua tendo prioridade. Mesmo bundle: instala por cima sem apagar o app, save preservado. Teste: abrir e jogar uns 2 minutos; os logs devem chegar sozinhos. Ponte deve mostrar build 56.",
+   "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia-pc/0.5.7.56/Destinia-PC-0.5.7.56.ipa",
+   "size": 8146499,
    "appPermissions": {
     "entitlements": [],
     "privacy": [
@@ -688,6 +688,16 @@
     ]
    },
    "versions": [
+    {
+     "version": "0.5.7.56",
+     "buildVersion": "56",
+     "date": "2027-01-01",
+     "localizedDescription": "Build 56 do Destinia compilada no PC Windows (xcross/LLVM, sem Xcode), ja com a telemetria configurada de fabrica: nao precisa escanear QR nem colar URL/token, e a configuracao nao some ao reinstalar. Configuracao manual, se existir, continua tendo prioridade. Mesmo bundle: instala por cima sem apagar o app, save preservado. Teste: abrir e jogar uns 2 minutos; os logs devem chegar sozinhos. Ponte deve mostrar build 56.",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia-pc/0.5.7.56/Destinia-PC-0.5.7.56.ipa",
+     "size": 8146499,
+     "minOSVersion": "15.0",
+     "sha256": "8812c41cd35fab95207e38f10f3c16f071a1a398f9e07ac0fc60e225e6442f6a"
+    },
     {
      "version": "0.5.7.55.1",
      "buildVersion": "55.1",
