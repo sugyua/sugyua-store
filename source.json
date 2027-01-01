@@ -689,6 +689,16 @@
    },
    "versions": [
     {
+     "version": "0.5.7.58",
+     "buildVersion": "58",
+     "date": "2027-01-01",
+     "localizedDescription": "Build 58 (diagnostico): captura automatica do perfil do quadro lento do critico (SLOW_PROFILE na ponte). Sem mudanca de gameplay; telemetria embutida.",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia-pc/0.5.7.58/Destinia-PC-0.5.7.58.ipa",
+     "size": 8152320,
+     "minOSVersion": "15.0",
+     "sha256": "012d5942342a2e80e26ad9ccc75677b41aab89243c01649cbbab603a882d3514"
+    },
+    {
      "version": "0.5.7.57",
      "buildVersion": "57",
      "date": "2027-01-01",
