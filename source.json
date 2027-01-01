@@ -319,10 +319,20 @@
       "bundleIdentifier": "com.destinia.tcidiagnostic",
       "developerName": "Sugyua",
       "subtitle": "RPG — build nativa",
-      "localizedDescription": "Build 50: corrige o servidor de telemetria (a planilha recusava os lotes reais com erro_interno e a fila so crescia) e o jogo para de acumular relatorios enquanto o servidor nao e atualizado — tela clara, nada perdido. Tambem mede o tempo por regiao do jogo para atacar o FPS (meta 16 FPS). Teste: copia do save antes, instalar por cima sem apagar, atualizar o servidor no Apps Script editando a implantacao existente, depois NUVEM > Testar e ativar e ver a fila cair para zero; jogar 10 min na mesma cena e comparar o FPS.",
+      "localizedDescription": "Build 51: ponte de diagnostico com o PC via Tailscale (mesmo desenho do relogio): log ao vivo e ordens de teste em lista branca para atacar o FPS com medicao na cena real (meta 16 FPS). PC fora do ar = jogo normal, sem erro na tela; nenhuma ordem toca o save. Teste: instalar por cima sem apagar, deixar a janela Destinia Bridge aberta no PC, abrir o jogo na cena pesada e permitir rede local se o iPhone pedir.",
       "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/icon.png",
       "tintColor": "#A58C58",
       "versions": [
+        {
+          "version": "0.5.7.51",
+          "buildVersion": "51",
+          "date": "2027-01-01",
+          "localizedDescription": "Build 51: ponte de diagnostico com o PC via Tailscale (mesmo desenho do relogio): log ao vivo e ordens de teste em lista branca para atacar o FPS com medicao na cena real (meta 16 FPS). PC fora do ar = jogo normal, sem erro na tela; nenhuma ordem toca o save. Teste: instalar por cima sem apagar, deixar a janela Destinia Bridge aberta no PC, abrir o jogo na cena pesada e permitir rede local se o iPhone pedir.",
+          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.51/TCIProbe-iOS-unsigned.ipa",
+          "size": 8118533,
+          "minOSVersion": "15.0",
+          "sha256": "868cf395c235785887467c9eefb0a66a10521d8b1986337288142763d61db48d"
+        },
         {
           "version": "0.5.7.50",
           "buildVersion": "50",
@@ -499,11 +509,11 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.5.7.50",
-      "versionDate": "2026-12-12",
-      "versionDescription": "Build 50: corrige o servidor de telemetria (a planilha recusava os lotes reais com erro_interno e a fila so crescia) e o jogo para de acumular relatorios enquanto o servidor nao e atualizado — tela clara, nada perdido. Tambem mede o tempo por regiao do jogo para atacar o FPS (meta 16 FPS). Teste: copia do save antes, instalar por cima sem apagar, atualizar o servidor no Apps Script editando a implantacao existente, depois NUVEM > Testar e ativar e ver a fila cair para zero; jogar 10 min na mesma cena e comparar o FPS.",
-      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.50/TCIProbe-iOS-unsigned.ipa",
-      "size": 8107400,
+      "version": "0.5.7.51",
+      "versionDate": "2027-01-01",
+      "versionDescription": "Build 51: ponte de diagnostico com o PC via Tailscale (mesmo desenho do relogio): log ao vivo e ordens de teste em lista branca para atacar o FPS com medicao na cena real (meta 16 FPS). PC fora do ar = jogo normal, sem erro na tela; nenhuma ordem toca o save. Teste: instalar por cima sem apagar, deixar a janela Destinia Bridge aberta no PC, abrir o jogo na cena pesada e permitir rede local se o iPhone pedir.",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.51/TCIProbe-iOS-unsigned.ipa",
+      "size": 8118533,
       "appPermissions": {
         "entitlements": [],
         "privacy": [
