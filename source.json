@@ -689,6 +689,16 @@
    },
    "versions": [
     {
+      "version": "0.5.7.65",
+      "buildVersion": "65",
+      "date": "2027-01-01",
+      "localizedDescription": "Build 65 (item 3 de 10): auto-pocao inteligente com cara de atualizacao oficial — PV abaixo de 35% usa pocao vermelha da bolsa, PM abaixo de 25% usa a azul, menor frasco primeiro, pelo uso normal do jogo; nao gasta em pausa, menu ou cena. Botao POCAO na fileira de diagnostico abre a tela AUTO-POCAO (fonte pixelada, caixa escura com moldura dourada, titulo laranja, frascos vermelho/azul) p/ ligar/desligar e ajustar os limiares; frasquinho junto as barras PV/PM mostra que esta ligado e um aviso pixelado aparece quando a pocao entra. Instalar por cima sem apagar (save intacto) e conferir lutando com PV baixo.",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/Destinia-PC-0.5.7.65.ipa",
+      "size": 8234128,
+      "minOSVersion": "15.0",
+      "sha256": "e980f912547cf8b4cb8a4abb6b1b456748d714dc27d184a071b2f04c7e654aa4"
+    },
+    {
       "version": "0.5.7.64",
       "buildVersion": "64",
       "date": "2027-01-01",
