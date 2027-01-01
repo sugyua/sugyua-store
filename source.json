@@ -669,15 +669,15 @@
       "name": "Destinia PC (compilado no PC)",
       "bundleIdentifier": "com.destinia.tcidiagnostic",
       "developerName": "Sugyua",
-      "subtitle": "RPG — build 54 compilada no Windows (corrigida)",
-      "localizedDescription": "Mesma build 54 do Destinia, compilada no PC Windows com xcross/LLVM, sem Xcode e sem Mac. Versao 54.1 corrige a permissao de execucao do binario no IPA: a 54 do PC fechava na abertura. Mesmo bundle: instala por cima do Destinia sem apagar o app, save preservado. Teste: abrir, trocar de menu, dar golpe critico e entrar/sair de cutscene; a ponte deve mostrar build 54.",
+      "subtitle": "RPG — build 55 compilada no Windows",
+      "localizedDescription": "Mesma build 55 do Destinia, compilada no PC Windows com xcross/LLVM, sem Xcode e sem Mac, p/ teste e comparacao com a versao oficial do GitHub Actions. Build 55: zoom do golpe critico (Grp_closeupScreen2) nativo. Mesmo bundle: instala por cima do Destinia sem apagar o app, save preservado. Teste: abrir, trocar de menu, dar golpe critico e entrar/sair de cutscene; a ponte deve mostrar build 55.",
       "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/icon.png",
       "tintColor": "#A58C58",
-      "version": "0.5.7.54.1",
+      "version": "0.5.7.55",
       "versionDate": "2027-01-01",
-      "versionDescription": "Mesma build 54 do Destinia, compilada no PC Windows com xcross/LLVM, sem Xcode e sem Mac. Versao 54.1 corrige a permissao de execucao do binario no IPA: a 54 do PC fechava na abertura. Mesmo bundle: instala por cima do Destinia sem apagar o app, save preservado. Teste: abrir, trocar de menu, dar golpe critico e entrar/sair de cutscene; a ponte deve mostrar build 54.",
-      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia-pc/0.5.7.54.1/Destinia-PC-0.5.7.54.1.ipa",
-      "size": 8144593,
+      "versionDescription": "Mesma build 55 do Destinia, compilada no PC Windows com xcross/LLVM, sem Xcode e sem Mac, p/ teste e comparacao com a versao oficial do GitHub Actions. Build 55: zoom do golpe critico (Grp_closeupScreen2) nativo. Mesmo bundle: instala por cima do Destinia sem apagar o app, save preservado. Teste: abrir, trocar de menu, dar golpe critico e entrar/sair de cutscene; a ponte deve mostrar build 55.",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia-pc/0.5.7.55/Destinia-PC-0.5.7.55.ipa",
+      "size": 8145602,
       "appPermissions": {
         "entitlements": [],
         "privacy": [
@@ -688,6 +688,16 @@
         ]
       },
       "versions": [
+        {
+          "version": "0.5.7.55",
+          "buildVersion": "55",
+          "date": "2027-01-01",
+          "localizedDescription": "Mesma build 55 do Destinia, compilada no PC Windows com xcross/LLVM, sem Xcode e sem Mac, p/ teste e comparacao com a versao oficial do GitHub Actions. Build 55: zoom do golpe critico (Grp_closeupScreen2) nativo. Mesmo bundle: instala por cima do Destinia sem apagar o app, save preservado. Teste: abrir, trocar de menu, dar golpe critico e entrar/sair de cutscene; a ponte deve mostrar build 55.",
+          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia-pc/0.5.7.55/Destinia-PC-0.5.7.55.ipa",
+          "size": 8145602,
+          "minOSVersion": "15.0",
+          "sha256": "de5a0e9071903f9965b69a73710d7596675ebb24329a7398fdeab0e598c9f1a8"
+        },
         {
           "version": "0.5.7.54.1",
           "buildVersion": "54.1",
