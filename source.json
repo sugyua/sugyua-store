@@ -689,6 +689,16 @@
    },
    "versions": [
     {
+     "version": "0.5.7.57",
+     "buildVersion": "57",
+     "date": "2027-01-01",
+     "localizedDescription": "Build 57: efeitos de tela inteira (bright/dark/gray/blur) nativos - alvo do quadro de ~0,57 s no golpe critico. Telemetria embutida. Instalar por cima, sem apagar.",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia-pc/0.5.7.57/Destinia-PC-0.5.7.57.ipa",
+     "size": 8146478,
+     "minOSVersion": "15.0",
+     "sha256": "5d35029ff14ce6777ce77be162e2adc2eb239674d95a0ccb95908452e751ad80"
+    },
+    {
      "version": "0.5.7.56",
      "buildVersion": "56",
      "date": "2027-01-01",
