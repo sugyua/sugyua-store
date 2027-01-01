@@ -689,6 +689,16 @@
    },
    "versions": [
     {
+      "version": "0.5.7.66",
+      "buildVersion": "66",
+      "date": "2027-01-01",
+      "localizedDescription": "Build 66 (item 4 de 10): rastreador de missao no HUD com cara de atualizacao oficial — caixa escura com moldura dourada e pergaminho pixel abaixo das barras LV/PV/PM, titulo laranja da missao atual e objetivo com progresso em branco, so em gameplay e sem cobrir minimapa nem controles; sem missao ativa, nenhuma caixa. Botao MISSAO na fileira de diagnostico abre a tela MISSAO p/ ligar/desligar (padrao ligado). So leitura do jogo, save intacto. Instalar por cima sem apagar e conferir jogando com missao ativa.",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/Destinia-PC-0.5.7.66.ipa",
+      "size": 8242706,
+      "minOSVersion": "15.0",
+      "sha256": "9c236f7284a6da916dfb61443a838ea0c7f96bdce7f33d04976a775925558801"
+    },
+    {
       "version": "0.5.7.65",
       "buildVersion": "65",
       "date": "2027-01-01",
