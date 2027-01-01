@@ -334,6 +334,16 @@
    "tintColor": "#A58C58",
    "versions": [
     {
+     "version": "0.5.7.55",
+     "buildVersion": "55",
+     "date": "2027-01-01",
+     "localizedDescription": "Build 55: Grp_closeupScreen2 inteiro em nativo (zoom de tela cheia do golpe critico). A ponte da 54 mediu o critico ainda travando ~890 ms por quadro em 3 quadros seguidos (1,1 FPS): ao acertar critico o jogo chama o zoom de tela cheia em ARM32 emulado, um por quadro. Agora o zoom roda em C++ no proprio framebuffer, com o corpo emulado de reserva fora dos casos cobertos; prova por teste diferencial e hash de quadros identicos (50/50 e 360/360). Gameplay, ponte e save intactos; meta 16 FPS. Teste: instalar por cima sem apagar, forcar golpe critico e avisar p/ remedirmos pela ponte (base: ~890 ms/quadro).",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.55/TCIProbe-iOS-unsigned.ipa",
+     "size": 8135302,
+     "minOSVersion": "15.0",
+     "sha256": "44366797fd5ecce89cc3b2ffdc64599f403f27aa1a336f7aa41c762e7332e0c5"
+    },
+    {
      "version": "0.5.7.54",
      "buildVersion": "54",
      "date": "2027-01-01",
