@@ -689,6 +689,16 @@
    },
    "versions": [
     {
+     "version": "0.5.7.59",
+     "buildVersion": "59",
+     "date": "2027-01-01",
+     "localizedDescription": "Build 59: desenho de sprite simples inteiro nativo (critico) + fim da instrumentacao da 58. Telemetria embutida.",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia-pc/0.5.7.59/Destinia-PC-0.5.7.59.ipa",
+     "size": 8149112,
+     "minOSVersion": "15.0",
+     "sha256": "ab0fef8bcb0194bf3f5f6b7b5170ea60d33e2f88a59124c82d0616dad8bda0d5"
+    },
+    {
      "version": "0.5.7.58",
      "buildVersion": "58",
      "date": "2027-01-01",
