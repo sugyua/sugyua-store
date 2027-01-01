@@ -689,6 +689,16 @@
    },
    "versions": [
     {
+      "version": "0.5.7.64",
+      "buildVersion": "64",
+      "date": "2027-01-01",
+      "localizedDescription": "Build 64 (item 2 de 10): backup do save com cara de atualizacao oficial — botao SAVE na fileira de diagnostico abre a tela BACKUP DO SAVE (fonte pixelada, caixa escura com moldura dourada, titulo laranja). Guardar agora, exportar arquivo compartilhavel, importar e restaurar com confirmacao; backup automatico na abertura (ultimos 5) e o save atual sempre guardado antes de qualquer troca. Instalar por cima sem apagar (save intacto), abrir SAVE e guardar um backup p/ conferir.",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/Destinia-PC-0.5.7.64.ipa",
+      "size": 8225484,
+      "minOSVersion": "15.0",
+      "sha256": "c9e5aaac96b812e6dcde3558b11fecf48c07e93abfa05d84d39dbb2bed176ec6"
+    },
+    {
       "version": "0.5.7.63",
       "buildVersion": "63",
       "date": "2027-01-01",
