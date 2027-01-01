@@ -15,6 +15,16 @@
       "tintColor": "#39FF8C",
       "versions": [
         {
+          "version": "0.2.0",
+          "buildVersion": "10",
+          "size": 735880,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/sugyua/umbra-haylou-ios/releases/download/umbra-haylou-v0.2.0/UmbraHaylou-iOS-unsigned.ipa",
+          "localizedDescription": "Galeria UMBRA-01/02 com envio pelo app, aba Saude ao vivo + estimativa de bateria, reconexao reforcada, tema Umbrella.",
+          "date": "2027-01-01",
+          "sha256": "f7a163c342e036d17792e8801c4b052b86faee5db79fadec867313e1eb6d546f"
+        },
+        {
           "version": "0.1.8",
           "buildVersion": "9",
           "size": 184041,
@@ -95,11 +105,11 @@
           "sha256": "275f371c070128c23d3dd057ef29e180e9661cadb554376a47c34907a6679912"
         }
       ],
-      "version": "0.1.8",
-      "versionDate": "2026-12-27",
-      "versionDescription": "Canal de ordens do PC + pede bateria/BPM/passos e interpreta respostas.",
-      "downloadURL": "https://github.com/sugyua/umbra-haylou-ios/releases/download/umbra-haylou-v0.1.8/UmbraHaylou-iOS-unsigned.ipa",
-      "size": 184041,
+      "version": "0.2.0",
+      "versionDate": "2027-01-01",
+      "versionDescription": "Galeria UMBRA-01/02 com envio pelo app, aba Saude ao vivo + estimativa de bateria, reconexao reforcada, tema Umbrella.",
+      "downloadURL": "https://github.com/sugyua/umbra-haylou-ios/releases/download/umbra-haylou-v0.2.0/UmbraHaylou-iOS-unsigned.ipa",
+      "size": 735880,
       "appPermissions": {
         "entitlements": [],
         "privacy": [
