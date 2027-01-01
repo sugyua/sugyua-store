@@ -324,6 +324,16 @@
       "tintColor": "#A58C58",
       "versions": [
         {
+          "version": "0.5.7.53",
+          "buildVersion": "53",
+          "date": "2027-01-01",
+          "localizedDescription": "Build 53: Grp_drawClipWImageP inteiro em nativo (todos os modos de desenho, incl. aura). A ponte da 52 mediu na gameplay 8,7-9,5 FPS / ~104-114 ms por quadro com o desenho de sprites como funcao mais quente (872 mil instrucoes/quadro + 137 mil do aura); agora setup, clipping e lacos rodam em C++, com o corpo emulado de reserva fora dos casos cobertos. Selecao de personagens segue 15,8 FPS; ponte, save e gameplay intactos; meta 16 FPS. Teste: instalar por cima sem apagar, voltar a gameplay e avisar p/ remedirmos pela ponte na mesma cena.",
+          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.53/TCIProbe-iOS-unsigned.ipa",
+          "size": 8126848,
+          "minOSVersion": "15.0",
+          "sha256": "d79556ce2a707bb7257df16cee6a7d76d231c7fea461f8571f7e163719fdf17f"
+        },
+        {
           "version": "0.5.7.52",
           "buildVersion": "52",
           "date": "2027-01-01",
@@ -519,11 +529,11 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.5.7.52",
+      "version": "0.5.7.53",
       "versionDate": "2027-01-01",
-      "versionDescription": "Build 52: Grp_fillRect inteiro em nativo. A ponte da 51 mediu na selecao de personagens 9,5 FPS / ~104 ms por quadro com Grp_fillRect como funcao mais quente; agora entrada, clipping e laco de linhas rodam em C++ (solido e alpha, clip identico ao original), com o corpo emulado de reserva fora dos casos cobertos. Ponte, save e gameplay intactos; meta 16 FPS. Teste: instalar por cima sem apagar, voltar a selecao de personagens e avisar p/ remedirmos pela ponte na mesma cena.",
-      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.52/TCIProbe-iOS-unsigned.ipa",
-      "size": 8121329,
+      "versionDescription": "Build 53: Grp_drawClipWImageP inteiro em nativo (todos os modos de desenho, incl. aura). A ponte da 52 mediu na gameplay 8,7-9,5 FPS / ~104-114 ms por quadro com o desenho de sprites como funcao mais quente (872 mil instrucoes/quadro + 137 mil do aura); agora setup, clipping e lacos rodam em C++, com o corpo emulado de reserva fora dos casos cobertos. Selecao de personagens segue 15,8 FPS; ponte, save e gameplay intactos; meta 16 FPS. Teste: instalar por cima sem apagar, voltar a gameplay e avisar p/ remedirmos pela ponte na mesma cena.",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.53/TCIProbe-iOS-unsigned.ipa",
+      "size": 8126848,
       "appPermissions": {
         "entitlements": [],
         "privacy": [
