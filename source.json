@@ -590,6 +590,36 @@
         "entitlements": [],
         "privacy": []
       }
+    },
+    {
+      "name": "Prova Xcross (compilado no PC)",
+      "bundleIdentifier": "com.sugya.ProvaXcross",
+      "developerName": "Sugyua",
+      "subtitle": "Teste de compilacao iOS no Windows",
+      "localizedDescription": "App de prova compilado no PC Windows com xcross, sem Xcode e sem Mac: SwiftUI + ObjC++ num IPA unsigned arm64. Abrir e conferir a tela \"ObjC++ compilado no PC via xcross\" com a soma 42 fecha a prova de compilar iOS no PC.",
+      "iconURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/prova-xcross/icon.png",
+      "tintColor": "#9B7DE5",
+      "version": "1.0",
+      "versionDate": "2027-01-01",
+      "versionDescription": "App de prova compilado no PC Windows com xcross, sem Xcode e sem Mac: SwiftUI + ObjC++ num IPA unsigned arm64. Abrir e conferir a tela \"ObjC++ compilado no PC via xcross\" com a soma 42 fecha a prova de compilar iOS no PC.",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/prova-xcross/1.0/ProvaXcross.ipa",
+      "size": 14688,
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": []
+      },
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2027-01-01",
+          "localizedDescription": "App de prova compilado no PC Windows com xcross, sem Xcode e sem Mac: SwiftUI + ObjC++ num IPA unsigned arm64. Abrir e conferir a tela \"ObjC++ compilado no PC via xcross\" com a soma 42 fecha a prova de compilar iOS no PC.",
+          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/prova-xcross/1.0/ProvaXcross.ipa",
+          "size": 14688,
+          "minOSVersion": "17.0",
+          "sha256": "a678495aaf9f0db48cb2f01d42908e0518236f6589de37ca489d5b2beb99d3f3"
+        }
+      ]
     }
   ],
   "news": []
