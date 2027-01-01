@@ -324,6 +324,16 @@
       "tintColor": "#A58C58",
       "versions": [
         {
+          "version": "0.5.7.52",
+          "buildVersion": "52",
+          "date": "2027-01-01",
+          "localizedDescription": "Build 52: Grp_fillRect inteiro em nativo. A ponte da 51 mediu na selecao de personagens 9,5 FPS / ~104 ms por quadro com Grp_fillRect como funcao mais quente; agora entrada, clipping e laco de linhas rodam em C++ (solido e alpha, clip identico ao original), com o corpo emulado de reserva fora dos casos cobertos. Ponte, save e gameplay intactos; meta 16 FPS. Teste: instalar por cima sem apagar, voltar a selecao de personagens e avisar p/ remedirmos pela ponte na mesma cena.",
+          "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.52/TCIProbe-iOS-unsigned.ipa",
+          "size": 8121329,
+          "minOSVersion": "15.0",
+          "sha256": "4f334f02acf7910729ee6df61a298031765a1b2dee13b5694e278ad2d271288f"
+        },
+        {
           "version": "0.5.7.51",
           "buildVersion": "51",
           "date": "2027-01-01",
@@ -509,11 +519,11 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.5.7.51",
+      "version": "0.5.7.52",
       "versionDate": "2027-01-01",
-      "versionDescription": "Build 51: ponte de diagnostico com o PC via Tailscale (mesmo desenho do relogio): log ao vivo e ordens de teste em lista branca para atacar o FPS com medicao na cena real (meta 16 FPS). PC fora do ar = jogo normal, sem erro na tela; nenhuma ordem toca o save. Teste: instalar por cima sem apagar, deixar a janela Destinia Bridge aberta no PC, abrir o jogo na cena pesada e permitir rede local se o iPhone pedir.",
-      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.51/TCIProbe-iOS-unsigned.ipa",
-      "size": 8118533,
+      "versionDescription": "Build 52: Grp_fillRect inteiro em nativo. A ponte da 51 mediu na selecao de personagens 9,5 FPS / ~104 ms por quadro com Grp_fillRect como funcao mais quente; agora entrada, clipping e laco de linhas rodam em C++ (solido e alpha, clip identico ao original), com o corpo emulado de reserva fora dos casos cobertos. Ponte, save e gameplay intactos; meta 16 FPS. Teste: instalar por cima sem apagar, voltar a selecao de personagens e avisar p/ remedirmos pela ponte na mesma cena.",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/downloads/destinia/0.5.7.52/TCIProbe-iOS-unsigned.ipa",
+      "size": 8121329,
       "appPermissions": {
         "entitlements": [],
         "privacy": [
