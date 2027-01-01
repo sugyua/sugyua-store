@@ -689,6 +689,16 @@
    },
    "versions": [
     {
+     "version": "0.5.7.60",
+     "buildVersion": "60",
+     "date": "2027-01-01",
+     "localizedDescription": "Build 60: sem barras pretas — viewport larga na proporcao da tela (~520x240), zoom out igual ao PC mostrando mais mundo nas laterais, sem esticar/cortar. Mapa pequeno centrado com margem cinza. Instalar por cima sem apagar (save intacto) e mandar print da gameplay + FPS.",
+     "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/Destinia-PC-0.5.7.60.ipa",
+     "size": 8153956,
+     "minOSVersion": "15.0",
+     "sha256": "6643b17b0265ae9733c5ff8149074449252a2778c9f7109de15a69953e9ff72d"
+    },
+    {
      "version": "0.5.7.59",
      "buildVersion": "59",
      "date": "2027-01-01",
