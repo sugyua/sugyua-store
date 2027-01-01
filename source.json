@@ -689,6 +689,16 @@
    },
    "versions": [
     {
+      "version": "0.5.7.63",
+      "buildVersion": "63",
+      "date": "2027-01-01",
+      "localizedDescription": "Build 63 (item 1 de 10): scene lifecycle de verdade — o app abre linkado com o SDK novo, sem o contorno antigo; e diagnostico leve dos quadros isolados de ~0,4s em gameplay (so funcoes de carregamento, sem custo de FPS). Sem mudanca visual: mesma cara de atualizacao oficial. Instalar por cima sem apagar (save intacto), abrir e jogar uns minutos; se der a travadinha de 0,4s, a causa chega sozinha na ponte.",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/Destinia-PC-0.5.7.63.ipa",
+      "size": 8166750,
+      "minOSVersion": "15.0",
+      "sha256": "a668a24bdf49125e44012387bf2bbd2abf867cbf1455f366abd45e9b008682c0"
+    },
+    {
       "version": "0.5.7.62",
       "buildVersion": "62",
       "date": "2027-01-01",
