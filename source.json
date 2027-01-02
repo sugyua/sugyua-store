@@ -689,6 +689,16 @@
    },
    "versions": [
     {
+      "version": "0.5.7.74",
+      "buildVersion": "74",
+      "date": "2027-01-02",
+      "localizedDescription": "Build 74: a fileira de botoes do host (DADOS/PERFIL/RELATORIO/AJUSTES/SAVE/POCAO/MISSAO/VIAGEM/CODEX/BAU/RESET/MURAL/MAGO) agora aparece sozinha no celular. Causa do CODEX sumido: a fileira nascia escondida atras do toggle de diagnostico da tela de telemetria. Agora nasce visivel, sempre dentro da safe area (encolhe ou quebra em duas fileiras em tela estreita), e quem esconder pelo toggle tem a escolha salva. Titulo da tela do catalogo acompanha a aba (CATALOGO/CODEX). Instalar por cima sem apagar (save intacto), abrir, conferir o CODEX visivel na fileira e abrir a tela dele",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/Destinia-PC-0.5.7.74.ipa",
+      "size": 8391784,
+      "minOSVersion": "15.0",
+      "sha256": "5893aed0795215351e9899936fb7c31f4c75958cf3f8d2e8f6cc051bdbf648f8"
+    },
+    {
       "version": "0.5.7.73",
       "buildVersion": "73",
       "date": "2027-01-02",
