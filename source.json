@@ -689,6 +689,16 @@
    },
    "versions": [
     {
+      "version": "0.5.7.71",
+      "buildVersion": "71",
+      "date": "2027-01-01",
+      "localizedDescription": "Build 71 (item 9 de 10): bounties diarias com cara de atualizacao oficial — botao MURAL na fileira abre o MURAL DE CONTRATOS (caixa escura, moldura dourada, icone pixel do mural, titulo laranja). 3 contratos por dia girando pela data: caca a Soldados Imperiais, chefe do dia e caca epica, recompensa em ouro proporcional ao nivel (regra do PC). Abates contados no hook original de derrota, progresso tambem no rastreador MISSAO, resgate com confirmacao em 2 toques, backup do save antes do primeiro resgate e sidecar com checksum — falha nao muda nada e nao ha resgate duplo. Instalar por cima sem apagar e testar MURAL na fileira (com diagnostico ligado, durante o jogo): conferir os 3 contratos, derrotar um alvo e ver o progresso subir.",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/Destinia-PC-0.5.7.71.ipa",
+      "size": 8371358,
+      "minOSVersion": "15.0",
+      "sha256": "df04f5b5ab452ce7a6708785adae40c924e62e24ce1aef186d8ad0fa6c4125f4"
+    },
+    {
       "version": "0.5.7.70",
       "buildVersion": "70",
       "date": "2027-01-01",
