@@ -689,6 +689,16 @@
    },
    "versions": [
     {
+      "version": "0.5.7.69",
+      "buildVersion": "69",
+      "date": "2027-01-01",
+      "localizedDescription": "Build 69 (item 7 de 10): bau compartilhado entre personagens com cara de atualizacao oficial — botao BAU na fileira abre a tela BAU COMPARTILHADO (caixa escura, moldura dourada, bau pixel, titulo laranja). 48 slots em 2 paginas, abas BAU/MOCHILA, grade no estilo do inventario, cor de raridade, GUARDAR/RETIRAR com confirmacao. Persistencia segura: backup do save antes da primeira transferencia, bau gravado de forma atomica com checksum e save original depois de cada transferencia — no pior caso duplica, nunca perde item. Equipamento guardado sem perda e retirado identico em outro personagem. Instalar por cima sem apagar e testar BAU na fileira (com diagnostico ligado, durante o jogo).",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/Destinia-PC-0.5.7.69.ipa",
+      "size": 8332773,
+      "minOSVersion": "15.0",
+      "sha256": "88b186463e6a4b9b0c9cf481bdcdc7bb53211524ca6bec913db84ab5374884c0"
+    },
+    {
       "version": "0.5.7.68",
       "buildVersion": "67",
       "date": "2027-01-01",
