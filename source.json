@@ -689,6 +689,16 @@
    },
    "versions": [
     {
+      "version": "0.5.7.68",
+      "buildVersion": "67",
+      "date": "2027-01-01",
+      "localizedDescription": "Build 68 (item 6 de 10): catalogo de equipamentos + codex de drops com cara de atualizacao oficial — botao CODEX na fileira abre a tela CATALOGO (caixa escura, moldura dourada, livro pixel, titulo laranja). Aba CATALOGO: 48 equipamentos x 5 raridades = 240 entradas, filtros Guerreiro/Atirador/Ladino e Armas/Armaduras, detalhe com raridades coloridas e onde dropa. Aba CODEX: 73 especies lidas dos dados originais do jogo, filtros Todos/Comuns/Chefes, detalhe com drops, aparicoes e variantes. So leitura, save intacto. Instalar por cima sem apagar e testar CODEX na fileira (com diagnostico ligado).",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/Destinia-PC-0.5.7.68.ipa",
+      "size": 8295509,
+      "minOSVersion": "15.0",
+      "sha256": "6419347fee618b07521b3550c67101bbce2f7547be49e34c64bd6e2c3164eb06"
+    },
+    {
       "version": "0.5.7.67",
       "buildVersion": "67",
       "date": "2027-01-01",
