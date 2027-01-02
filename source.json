@@ -689,6 +689,16 @@
    },
    "versions": [
     {
+      "version": "0.5.7.72",
+      "buildVersion": "72",
+      "date": "2027-01-01",
+      "localizedDescription": "Build 72 (item 10 de 10, ultimo): classe Mago jogavel com cara de atualizacao oficial — botao MAGO na fileira abre a tela do Mago (retrato pixel de chapeu/barba/cajado, caixa escura, moldura dourada, titulo laranja). Criacao: personagem novo em slot livre pela tela original (Guerreiro recomendado, arvore com Espada de Fogo, Redemoinho e Ataque Meteoro), entra no jogo e consagra na tela MAGO (confirmacao em 2 toques, backup do save antes). Atributos viram perfil de mago (INT+7, FOR-4, VIT-3, soma zero) e os pontos de habilidade gastos voltam de graca p/ montar a build de magia; cajados e robes do Mago entraram no catalogo (aba MAGO no CODEX, 320 entradas). Desfazer restaura o perfil base; save continua original e nenhum personagem existente muda sem o seu toque. Instalar por cima sem apagar e testar MAGO na fileira (com diagnostico ligado, durante o jogo)",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/Destinia-PC-0.5.7.72.ipa",
+      "size": 8389513,
+      "minOSVersion": "15.0",
+      "sha256": "c920485d1fe7c5a2e12504cf794ad2e9f317c3f0840aaa02c569c41e09fe86f3"
+    },
+    {
       "version": "0.5.7.71",
       "buildVersion": "71",
       "date": "2027-01-01",
