@@ -689,6 +689,16 @@
    },
    "versions": [
     {
+      "version": "0.5.7.73",
+      "buildVersion": "73",
+      "date": "2027-01-02",
+      "localizedDescription": "Build 73: o controle de volume do menu do proprio jogo agora manda de verdade (musica e efeitos separados, 0 a 5). Causa do bug da 72: o jogo manda setSoundVolume(canal, nivel, maximo) e o app lia o maximo (sempre 5) como nivel, entao o som ficava sempre no maximo e o menu nao mudava nada. Padrao confortavel 3/5 ate o jogo mandar o nivel salvo dele; o nivel fica salvo entre aberturas e os sliders da tela AJUSTES do host foram ligados como reserva. Instalar por cima sem apagar (save intacto), abrir o jogo e testar baixar/subir musica e efeitos no menu de opcoes do proprio jogo",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/Destinia-PC-0.5.7.73.ipa",
+      "size": 8391292,
+      "minOSVersion": "15.0",
+      "sha256": "070dfd4bc0fbf1bfad6d15660d5d24e7f5cf5678cc433ee38ed8bd07985bef55"
+    },
+    {
       "version": "0.5.7.72",
       "buildVersion": "72",
       "date": "2027-01-01",
