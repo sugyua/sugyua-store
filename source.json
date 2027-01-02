@@ -689,6 +689,16 @@
    },
    "versions": [
     {
+      "version": "0.5.7.70",
+      "buildVersion": "70",
+      "date": "2027-01-01",
+      "localizedDescription": "Build 70 (item 8 de 10): reset de atributos e habilidades com cara de atualizacao oficial — botao RESET na fileira abre o SANTUARIO DO PODER (caixa escura, moldura dourada, pergaminho pixel, titulo laranja). 5.000 G por reset, igual ao Mago dos Bosses do PC: atributos voltam todos ao nivel+10 pela escrita original do pergaminho do jogo; habilidades devolvem os pontos gastos p/ redistribuir. Confirmacao em 2 toques mostrando custo e o que volta, backup do save antes do primeiro reset e cobranca so depois de aplicar e conferir — falha nao muda nada. Instalar por cima sem apagar e testar RESET na fileira (com diagnostico ligado, durante o jogo, com 5.000 G).",
+      "downloadURL": "https://raw.githubusercontent.com/sugyua/sugyua-store/main/Destinia-PC-0.5.7.70.ipa",
+      "size": 8348418,
+      "minOSVersion": "15.0",
+      "sha256": "f52da1ce66fcdc462c35d5e32a589e1c194f0efe0b3d3f6de33a7dddc82afbf9"
+    },
+    {
       "version": "0.5.7.69",
       "buildVersion": "69",
       "date": "2027-01-01",
